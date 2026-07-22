@@ -53,7 +53,7 @@ Sorties :
 
 ### Format de `program.json`
 
-L’export regroupe les données en cinq collections : `programme`, `venues`, `movies`, `screenings`, `events` et `warnings`.
+L’export regroupe les données en cinq sections : `programme`, `venues`, `movies`, `screenings` et `warnings`.
 
 Chaque séance possède un identifiant stable, un `venue_id`, un `movie_id`, une date ISO `YYYY-MM-DD`, une heure normalisée `HH:MM` et sa version éventuelle (`VF`, `VO`, `VOST`, etc.). Les champs supplémentaires produits par l’extracteur sont conservés.
 

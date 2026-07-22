@@ -12,7 +12,7 @@ import hashlib
 import re
 from typing import Any, Dict, Iterable, List, Mapping, Optional
 
-_TIME_RE = re.compile(r"^(?P<hour>\d{1,2})\s*[h:]\s*(?P<minute>\d{2})$")
+_TIME_RE = re.compile(r"^(?P<hour>\d{1,2})\s*(?P<separator>[h:])\s*(?P<minute>\d{2})?$")
 _SLUG_RE = re.compile(r"[^a-z0-9]+")
 
 
@@ -34,7 +34,10 @@ def _normalize_time(value: str) -> tuple[str, Optional[str]]:
     if not match:
         return value, f"Unrecognised screening time: {value!r}"
     hour = int(match.group("hour"))
-    minute = int(match.group("minute"))
+    minute_text = match.group("minute")
+    if match.group("separator") == ":" and minute_text is None:
+        return value, f"Unrecognised screening time: {value!r}"
+    minute = int(minute_text or "0")
     if hour > 23 or minute > 59:
         return value, f"Invalid screening time: {value!r}"
     return f"{hour:02d}:{minute:02d}", None
@@ -128,6 +131,5 @@ def build_program_document(
             normalized_screenings,
             key=lambda item: (item["date"], item["time"], item["venue_id"], item["movie_id"]),
         ),
-        "events": [],
         "warnings": warnings,
     }
