@@ -47,10 +47,17 @@ python3 scripts/extract_month.py path/to/programme.pdf
 ```
 
 Sorties :
-- `data.js` (séances)
-- `movies.json` (fiches films extraites du PDF, avec fallback TMDB si nécessaire)
+- `data.js` : séances utilisées par le site statique ;
+- `movies.json` et `movies.js` : fiches films extraites du PDF, avec fallback TMDB si nécessaire ;
+- `program.json` : export canonique destiné aux applications, intégrations et contrôles de qualité.
 
-Les fiches films sont accessibles via `movie.html?title=...` (liens dans les séances).
+### Format de `program.json`
+
+L’export regroupe les données en cinq collections : `programme`, `venues`, `movies`, `screenings`, `events` et `warnings`.
+
+Chaque séance possède un identifiant stable, un `venue_id`, un `movie_id`, une date ISO `YYYY-MM-DD`, une heure normalisée `HH:MM` et sa version éventuelle (`VF`, `VO`, `VOST`, etc.). Les champs supplémentaires produits par l’extracteur sont conservés.
+
+`programme` contient la provenance du PDF, la période couverte, la version du schéma et la date d’extraction. `warnings` recueille les séances incomplètes, dates invalides et heures non reconnues au lieu de les corriger silencieusement. Cette séparation permet de publier les enregistrements fiables tout en gardant les ambiguïtés vérifiables.
 
 ## Fiches films
 
