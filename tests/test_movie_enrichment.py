@@ -22,6 +22,33 @@ De Olivier Nakache - Comédie dramatique
     assert extracted["JUSTE UNE ILLUSION"]["blurb"] == "Nous sommes en 1985."
 
 
+def test_duration_recovery_accepts_short_normal_and_whole_hour_films():
+    for duration in ("0h35", "1h56", "2h", "5h59"):
+        recovered = blurbs._recover_leading_duration({
+            "duration": None,
+            "blurb": f"{duration} Film description.",
+        })
+
+        assert recovered["duration"] == duration
+        assert recovered["blurb"] == "Film description."
+
+
+def test_duration_recovery_rejects_programme_clock_time():
+    recovered = blurbs._recover_leading_duration({
+        "duration": None,
+        "blurb": "10h30 Séance jeune public.",
+    })
+
+    assert recovered["duration"] is None
+    assert recovered["blurb"] == "10h30 Séance jeune public."
+
+
+def test_meta_duration_uses_same_plausibility_bound():
+    assert blurbs._parse_meta_line("De A - Drame - 0h35")["duration"] == "0h35"
+    assert blurbs._parse_meta_line("De A - Drame - 2h")["duration"] == "2h"
+    assert blurbs._parse_meta_line("De A - Drame - 10h30")["duration"] is None
+
+
 def test_build_movies_coalesces_missing_pdf_fields_from_tmdb(monkeypatch):
     monkeypatch.setattr(
         blurbs,

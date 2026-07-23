@@ -1,4 +1,4 @@
-window.PROGRAM_LAST_UPDATED = "2026-07-23T09:33:40+00:00";
+window.PROGRAM_LAST_UPDATED = "2026-07-23T10:03:43+00:00";
 window.PROGRAM = [
   {
     "cinema": "LUZY – Le Vox",

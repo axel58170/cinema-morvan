@@ -8,6 +8,27 @@ from typing import Any, Dict, List, Optional
 from api_clients import fetch_tmdb_details
 from parsing.screenings import Screening
 
+_DURATION_TOKEN_RE = re.compile(
+    r"\b(?P<hours>\d{1,2})h(?P<minutes>\d{2})?\b",
+    re.IGNORECASE,
+)
+_MAX_FILM_DURATION_MINUTES = 5 * 60 + 59
+
+
+def _plausible_duration_match(value: str) -> Optional[re.Match[str]]:
+    """Accept film runtimes from 0h01 through 5h59.
+
+    This covers shorts and unusually long features while rejecting programme
+    clock times such as 10h30 that OCR can place at the start of a blurb.
+    """
+    for match in _DURATION_TOKEN_RE.finditer(value or ""):
+        hours = int(match.group("hours"))
+        minutes = int(match.group("minutes") or "0")
+        total_minutes = hours * 60 + minutes
+        if minutes <= 59 and 1 <= total_minutes <= _MAX_FILM_DURATION_MINUTES:
+            return match
+    return None
+
 
 def _normalize_for_match(text: str) -> str:
     if not text:
@@ -96,7 +117,6 @@ def _parse_meta_line(line: str) -> Dict[str, Optional[str]]:
     if not line:
         return meta
     parts = [p.strip() for p in line.split(" - ") if p.strip()]
-    duration_re = re.compile(r"\b\d+h(\d{2})?\b")
     for part in parts:
         if part.startswith("De "):
             meta["director"] = part.replace("De ", "").strip()
@@ -104,14 +124,15 @@ def _parse_meta_line(line: str) -> Dict[str, Optional[str]]:
         if part.startswith("Avec "):
             meta["cast"] = part.replace("Avec ", "").strip()
             continue
-        if duration_re.search(part):
-            meta["duration"] = duration_re.search(part).group(0)
+        duration_match = _plausible_duration_match(part)
+        if duration_match:
+            meta["duration"] = duration_match.group(0)
             continue
     # Genre is typically the last non-duration, non-credit part
     for part in reversed(parts):
         if part.startswith("De ") or part.startswith("Avec "):
             continue
-        if duration_re.search(part):
+        if _DURATION_TOKEN_RE.search(part):
             continue
         meta["genre"] = part
         break
@@ -123,16 +144,17 @@ def _recover_leading_duration(
 ) -> Dict[str, Optional[str]]:
     if info.get("duration") or not info.get("blurb"):
         return info
-    match = re.match(
-        r"^\s*(?P<duration>\d{1,2}h(?:\d{2})?)\b\s*",
-        info["blurb"] or "",
-        flags=re.IGNORECASE,
-    )
-    if not match:
+    leading_match = _DURATION_TOKEN_RE.match((info["blurb"] or "").lstrip())
+    if (
+        not leading_match
+        or _plausible_duration_match(leading_match.group(0)) is None
+    ):
         return info
     recovered = dict(info)
-    recovered["duration"] = match.group("duration")
-    recovered["blurb"] = (info["blurb"] or "")[match.end():].strip() or None
+    recovered["duration"] = leading_match.group(0)
+    recovered["blurb"] = (
+        (info["blurb"] or "").lstrip()[leading_match.end():].strip() or None
+    )
     return recovered
 
 
