@@ -18,18 +18,17 @@ def load_pdf_base64(path: str) -> str:
         return base64.b64encode(handle.read()).decode("ascii")
 
 
-def call_mistral_ocr(pdf_path: str, include_image_base64: bool = False) -> Dict[str, Any]:
+def _call_mistral_document(
+    document: Dict[str, str],
+    include_image_base64: bool = False,
+) -> Dict[str, Any]:
     api_key = os.getenv("MISTRAL_API_KEY", "").strip()
     if not api_key:
         raise RuntimeError("MISTRAL_API_KEY is required")
 
-    pdf_b64 = load_pdf_base64(pdf_path)
     payload = {
         "model": MODEL,
-        "document": {
-            "type": "document_url",
-            "document_url": f"data:application/pdf;base64,{pdf_b64}",
-        },
+        "document": document,
         "include_image_base64": bool(include_image_base64),
     }
 
@@ -47,6 +46,25 @@ def call_mistral_ocr(pdf_path: str, include_image_base64: bool = False) -> Dict[
     with urllib.request.urlopen(req) as resp:
         raw = resp.read().decode("utf-8")
     return json.loads(raw)
+
+
+def call_mistral_ocr(pdf_path: str, include_image_base64: bool = False) -> Dict[str, Any]:
+    pdf_b64 = load_pdf_base64(pdf_path)
+    return _call_mistral_document(
+        {
+            "type": "document_url",
+            "document_url": f"data:application/pdf;base64,{pdf_b64}",
+        },
+        include_image_base64=include_image_base64,
+    )
+
+
+def call_mistral_image_ocr(png_bytes: bytes) -> Dict[str, Any]:
+    image_b64 = base64.b64encode(png_bytes).decode("ascii")
+    return _call_mistral_document({
+        "type": "image_url",
+        "image_url": f"data:image/png;base64,{image_b64}",
+    })
 
 
 def _http_get_json(url: str) -> Dict[str, Any]:
