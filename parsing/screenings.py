@@ -15,6 +15,9 @@ from parsing.tables import iter_lines_with_rows, parse_time_cell
 from rules.rules import ScreeningRecord
 
 DEFAULT_YEAR = 2025
+NUMERIC_DATE_RE = re.compile(
+    r"\b\d{1,2}[./-]\d{1,2}[./-](?P<year>\d{4}|\d{2})\b"
+)
 
 
 @dataclass(frozen=True)
@@ -48,9 +51,24 @@ def normalize_cinema(raw: str) -> Optional[str]:
 
 def normalize_title(raw: str) -> str:
     t = (raw or "").strip()
-    t = re.sub(r"\s*-\s*\d+h\d{2}\b.*$", "", t).strip()
+    t = re.sub(
+        r"\s+[-–—…]+\s*\d{1,2}h(?:\d{2})?\b.*$",
+        "",
+        t,
+        flags=re.IGNORECASE,
+    ).strip()
     t = re.sub(r"\s+", " ", t)
     return t
+
+
+def infer_programme_year(texts: Iterable[str]) -> Optional[int]:
+    for text in texts:
+        match = NUMERIC_DATE_RE.search(text or "")
+        if not match:
+            continue
+        year = int(match.group("year"))
+        return year if year >= 100 else 2000 + year
+    return None
 
 
 def _update_context_from_text(
@@ -117,8 +135,9 @@ def _parse_screenings_from_row(
     return results
 
 
-def process_tables(texts: List[str], year: int) -> List[Screening]:
+def process_tables(texts: List[str], year: Optional[int] = None) -> List[Screening]:
     results: List[Screening] = []
+    resolved_year = year if year is not None else infer_programme_year(texts) or DEFAULT_YEAR
 
     context = ParseContext()
 
@@ -141,7 +160,7 @@ def process_tables(texts: List[str], year: int) -> List[Screening]:
             if not row:
                 continue
 
-            maybe_idx_to_iso = _update_context_from_row(row, context, year)
+            maybe_idx_to_iso = _update_context_from_row(row, context, resolved_year)
             if maybe_idx_to_iso is not None:
                 context.col_idx_to_iso = maybe_idx_to_iso
                 continue
@@ -156,8 +175,8 @@ def process_tables(texts: List[str], year: int) -> List[Screening]:
     return results
 
 
-def parse_screenings(texts: List[str]) -> List[Screening]:
-    return process_tables(texts, year=DEFAULT_YEAR)
+def parse_screenings(texts: List[str], year: Optional[int] = None) -> List[Screening]:
+    return process_tables(texts, year=year)
 
 
 def screenings_to_records(screenings: List[Screening]) -> List[ScreeningRecord]:

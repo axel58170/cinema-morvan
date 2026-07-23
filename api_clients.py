@@ -18,18 +18,17 @@ def load_pdf_base64(path: str) -> str:
         return base64.b64encode(handle.read()).decode("ascii")
 
 
-def call_mistral_ocr(pdf_path: str, include_image_base64: bool = False) -> Dict[str, Any]:
+def _call_mistral_document(
+    document: Dict[str, str],
+    include_image_base64: bool = False,
+) -> Dict[str, Any]:
     api_key = os.getenv("MISTRAL_API_KEY", "").strip()
     if not api_key:
         raise RuntimeError("MISTRAL_API_KEY is required")
 
-    pdf_b64 = load_pdf_base64(pdf_path)
     payload = {
         "model": MODEL,
-        "document": {
-            "type": "document_url",
-            "document_url": f"data:application/pdf;base64,{pdf_b64}",
-        },
+        "document": document,
         "include_image_base64": bool(include_image_base64),
     }
 
@@ -47,6 +46,25 @@ def call_mistral_ocr(pdf_path: str, include_image_base64: bool = False) -> Dict[
     with urllib.request.urlopen(req) as resp:
         raw = resp.read().decode("utf-8")
     return json.loads(raw)
+
+
+def call_mistral_ocr(pdf_path: str, include_image_base64: bool = False) -> Dict[str, Any]:
+    pdf_b64 = load_pdf_base64(pdf_path)
+    return _call_mistral_document(
+        {
+            "type": "document_url",
+            "document_url": f"data:application/pdf;base64,{pdf_b64}",
+        },
+        include_image_base64=include_image_base64,
+    )
+
+
+def call_mistral_image_ocr(png_bytes: bytes) -> Dict[str, Any]:
+    image_b64 = base64.b64encode(png_bytes).decode("ascii")
+    return _call_mistral_document({
+        "type": "image_url",
+        "image_url": f"data:image/png;base64,{image_b64}",
+    })
 
 
 def _http_get_json(url: str) -> Dict[str, Any]:
@@ -92,23 +110,29 @@ def _format_duration(minutes: Optional[int]) -> Optional[str]:
     return f"{h}h"
 
 
-def fetch_tmdb_details(title: str, api_key: str) -> Dict[str, Optional[str]]:
+def _empty_tmdb_details(status: str) -> Dict[str, Any]:
+    return {
+        "tmdb_id": None,
+        "tmdb_lookup_status": status,
+        "original_title": None,
+        "original_language": None,
+        "yt_trailer_url": None,
+        "director": None,
+        "cast": None,
+        "genre": None,
+        "duration": None,
+        "blurb": None,
+        "release_date": None,
+        "poster_url": None,
+        "poster_url_w780": None,
+        "backdrop_url": None,
+        "source": None,
+    }
+
+
+def fetch_tmdb_details(title: str, api_key: str) -> Dict[str, Any]:
     if not title:
-        return {
-            "original_title": None,
-            "original_language": None,
-            "yt_trailer_url": None,
-            "director": None,
-            "cast": None,
-            "genre": None,
-            "duration": None,
-            "blurb": None,
-            "release_date": None,
-            "poster_url": None,
-            "poster_url_w780": None,
-            "backdrop_url": None,
-            "source": None,
-        }
+        return _empty_tmdb_details("not_found")
 
     query = urllib.parse.quote(title)
     search_url = (
@@ -118,59 +142,19 @@ def fetch_tmdb_details(title: str, api_key: str) -> Dict[str, Optional[str]]:
     try:
         payload = _http_get_json(search_url)
     except Exception:
-        return {
-            "original_title": None,
-            "original_language": None,
-            "yt_trailer_url": None,
-            "director": None,
-            "cast": None,
-            "genre": None,
-            "duration": None,
-            "blurb": None,
-            "release_date": None,
-            "poster_url": None,
-            "poster_url_w780": None,
-            "backdrop_url": None,
-            "source": None,
-        }
+        return _empty_tmdb_details("error")
 
     results = payload.get("results") or []
     if not results:
-        return {
-            "original_title": None,
-            "original_language": None,
-            "yt_trailer_url": None,
-            "director": None,
-            "cast": None,
-            "genre": None,
-            "duration": None,
-            "blurb": None,
-            "release_date": None,
-            "poster_url": None,
-            "poster_url_w780": None,
-            "backdrop_url": None,
-            "source": None,
-        }
+        return _empty_tmdb_details("not_found")
 
     first = results[0]
     if not isinstance(first, dict):
-        return {
-            "original_title": None,
-            "original_language": None,
-            "yt_trailer_url": None,
-            "director": None,
-            "cast": None,
-            "genre": None,
-            "duration": None,
-            "blurb": None,
-            "release_date": None,
-            "poster_url": None,
-            "poster_url_w780": None,
-            "backdrop_url": None,
-            "source": None,
-        }
+        return _empty_tmdb_details("not_found")
 
     movie_id = first.get("id")
+    if not movie_id:
+        return _empty_tmdb_details("not_found")
     original_title = first.get("original_title")
     original_language = first.get("original_language")
     trailer_url = None
@@ -183,6 +167,7 @@ def fetch_tmdb_details(title: str, api_key: str) -> Dict[str, Optional[str]]:
     poster_url = None
     poster_url_w780 = None
     backdrop_url = None
+    lookup_status = "matched"
 
     if movie_id:
         try:
@@ -217,8 +202,11 @@ def fetch_tmdb_details(title: str, api_key: str) -> Dict[str, Optional[str]]:
                 cast = ", ".join(top_cast)
         except Exception:
             trailer_url = None
+            lookup_status = "error"
 
     return {
+        "tmdb_id": movie_id,
+        "tmdb_lookup_status": lookup_status,
         "original_title": original_title,
         "original_language": original_language,
         "yt_trailer_url": trailer_url,

@@ -8,6 +8,27 @@ from typing import Any, Dict, List, Optional
 from api_clients import fetch_tmdb_details
 from parsing.screenings import Screening
 
+_DURATION_TOKEN_RE = re.compile(
+    r"\b(?P<hours>\d{1,2})h(?P<minutes>\d{2})?\b",
+    re.IGNORECASE,
+)
+_MAX_FILM_DURATION_MINUTES = 5 * 60 + 59
+
+
+def _plausible_duration_match(value: str) -> Optional[re.Match[str]]:
+    """Accept film runtimes from 0h01 through 5h59.
+
+    This covers shorts and unusually long features while rejecting programme
+    clock times such as 10h30 that OCR can place at the start of a blurb.
+    """
+    for match in _DURATION_TOKEN_RE.finditer(value or ""):
+        hours = int(match.group("hours"))
+        minutes = int(match.group("minutes") or "0")
+        total_minutes = hours * 60 + minutes
+        if minutes <= 59 and 1 <= total_minutes <= _MAX_FILM_DURATION_MINUTES:
+            return match
+    return None
+
 
 def _normalize_for_match(text: str) -> str:
     if not text:
@@ -96,7 +117,6 @@ def _parse_meta_line(line: str) -> Dict[str, Optional[str]]:
     if not line:
         return meta
     parts = [p.strip() for p in line.split(" - ") if p.strip()]
-    duration_re = re.compile(r"\b\d+h(\d{2})?\b")
     for part in parts:
         if part.startswith("De "):
             meta["director"] = part.replace("De ", "").strip()
@@ -104,18 +124,38 @@ def _parse_meta_line(line: str) -> Dict[str, Optional[str]]:
         if part.startswith("Avec "):
             meta["cast"] = part.replace("Avec ", "").strip()
             continue
-        if duration_re.search(part):
-            meta["duration"] = duration_re.search(part).group(0)
+        duration_match = _plausible_duration_match(part)
+        if duration_match:
+            meta["duration"] = duration_match.group(0)
             continue
     # Genre is typically the last non-duration, non-credit part
     for part in reversed(parts):
         if part.startswith("De ") or part.startswith("Avec "):
             continue
-        if duration_re.search(part):
+        if _DURATION_TOKEN_RE.search(part):
             continue
         meta["genre"] = part
         break
     return meta
+
+
+def _recover_leading_duration(
+    info: Dict[str, Optional[str]],
+) -> Dict[str, Optional[str]]:
+    if info.get("duration") or not info.get("blurb"):
+        return info
+    leading_match = _DURATION_TOKEN_RE.match((info["blurb"] or "").lstrip())
+    if (
+        not leading_match
+        or _plausible_duration_match(leading_match.group(0)) is None
+    ):
+        return info
+    recovered = dict(info)
+    recovered["duration"] = leading_match.group(0)
+    recovered["blurb"] = (
+        (info["blurb"] or "").lstrip()[leading_match.end():].strip() or None
+    )
+    return recovered
 
 
 def extract_movie_blurbs(texts: List[str]) -> Dict[str, Dict[str, Optional[str]]]:
@@ -162,7 +202,10 @@ def extract_movie_blurbs(texts: List[str]) -> Dict[str, Dict[str, Optional[str]]
                 **(_parse_meta_line(current_meta) if current_meta else {}),
                 "source": "pdf",
             }
-    return blurbs
+    return {
+        title: _recover_leading_duration(info)
+        for title, info in blurbs.items()
+    }
 
 
 def build_movies_from_texts(
@@ -175,13 +218,16 @@ def build_movies_from_texts(
     blurbs = extract_movie_blurbs(texts)
     blurb_titles = list(blurbs.keys())
 
-    tmdb_cache: Dict[str, Dict[str, Optional[str]]] = {}
+    tmdb_cache: Dict[str, Dict[str, Any]] = {}
 
     movies: List[Dict[str, Any]] = []
     for title in screening_titles:
         matched = _best_match_title(title, blurb_titles)
         blurb_info = blurbs.get(matched) if matched else None
-        tmdb_info: Dict[str, Optional[str]] = {}
+        tmdb_info: Dict[str, Any] = {
+            "tmdb_id": None,
+            "tmdb_lookup_status": "not_requested",
+        }
         if tmdb_key:
             if title not in tmdb_cache:
                 tmdb_cache[title] = fetch_tmdb_details(title, tmdb_key)
@@ -189,6 +235,8 @@ def build_movies_from_texts(
 
         entry: Dict[str, Any] = {
             "movie_title": title,
+            "tmdb_id": tmdb_info.get("tmdb_id"),
+            "tmdb_lookup_status": tmdb_info.get("tmdb_lookup_status"),
             "original_title": tmdb_info.get("original_title"),
             "original_language": tmdb_info.get("original_language"),
             "director": None,
@@ -206,14 +254,14 @@ def build_movies_from_texts(
 
         if blurb_info:
             entry.update({
-                "director": blurb_info.get("director"),
-                "cast": blurb_info.get("cast"),
-                "genre": blurb_info.get("genre"),
-                "duration": blurb_info.get("duration"),
-                "blurb": blurb_info.get("blurb"),
+                "director": blurb_info.get("director") or tmdb_info.get("director"),
+                "cast": blurb_info.get("cast") or tmdb_info.get("cast"),
+                "genre": blurb_info.get("genre") or tmdb_info.get("genre"),
+                "duration": blurb_info.get("duration") or tmdb_info.get("duration"),
+                "blurb": blurb_info.get("blurb") or tmdb_info.get("blurb"),
                 "source": "pdf",
             })
-        elif tmdb_info:
+        elif tmdb_info.get("tmdb_lookup_status") == "matched":
             entry.update({
                 "director": tmdb_info.get("director"),
                 "cast": tmdb_info.get("cast"),
