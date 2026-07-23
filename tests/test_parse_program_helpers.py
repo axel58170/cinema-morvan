@@ -9,6 +9,7 @@ from parsing.screenings import (
     DEFAULT_YEAR,
     _parse_screenings_from_row,
     _update_context_from_row,
+    normalize_title,
     parse_screenings,
 )
 
@@ -21,6 +22,14 @@ def test_parse_screenings_from_row_expands_times():
 
     assert [s.time for s in screenings] == ["16h30", "20h"]
     assert [s.version for s in screenings] == [None, "VOST"]
+
+
+def test_normalize_title_strips_duration_and_attached_annotations():
+    assert normalize_title(
+        "E.T. … 2h - Ciné plein air Hissez les Toiles"
+    ) == "E.T."
+    assert normalize_title("L'étranger - 2h") == "L'étranger"
+    assert normalize_title("La fille de 2h à 3h") == "La fille de 2h à 3h"
 
 
 def test_update_context_from_row_sets_date_mapping():

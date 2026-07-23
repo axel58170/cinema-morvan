@@ -65,6 +65,13 @@ def build_program_document(
         if not title:
             warnings.append({"type": "movie_without_title", "record": movie})
             continue
+        lookup_status = movie.get("tmdb_lookup_status")
+        if lookup_status in {"not_found", "error"}:
+            warnings.append({
+                "type": "movie_tmdb_lookup_unresolved",
+                "title": title,
+                "status": lookup_status,
+            })
         movie.setdefault("id", _movie_id(title))
         movie.setdefault("title", title)
         movie_by_title[title] = movie

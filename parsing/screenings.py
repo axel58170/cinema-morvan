@@ -51,7 +51,12 @@ def normalize_cinema(raw: str) -> Optional[str]:
 
 def normalize_title(raw: str) -> str:
     t = (raw or "").strip()
-    t = re.sub(r"\s*-\s*\d+h\d{2}\b.*$", "", t).strip()
+    t = re.sub(
+        r"\s+[-–—…]+\s*\d{1,2}h(?:\d{2})?\b.*$",
+        "",
+        t,
+        flags=re.IGNORECASE,
+    ).strip()
     t = re.sub(r"\s+", " ", t)
     return t
 

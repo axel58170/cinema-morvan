@@ -75,3 +75,27 @@ def test_program_document_warns_for_invalid_and_incomplete_inputs():
     }
     assert len(document["screenings"]) == 1
     assert "events" not in document
+
+
+def test_program_document_warns_only_for_attempted_unresolved_movie_lookups():
+    document = build_program_document(
+        [],
+        [
+            {"movie_title": "Offline", "tmdb_lookup_status": "not_requested"},
+            {"movie_title": "Missing", "tmdb_lookup_status": "not_found"},
+            {"movie_title": "Failed", "tmdb_lookup_status": "error"},
+        ],
+    )
+
+    assert document["warnings"] == [
+        {
+            "type": "movie_tmdb_lookup_unresolved",
+            "title": "Missing",
+            "status": "not_found",
+        },
+        {
+            "type": "movie_tmdb_lookup_unresolved",
+            "title": "Failed",
+            "status": "error",
+        },
+    ]

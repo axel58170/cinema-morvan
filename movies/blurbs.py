@@ -118,6 +118,24 @@ def _parse_meta_line(line: str) -> Dict[str, Optional[str]]:
     return meta
 
 
+def _recover_leading_duration(
+    info: Dict[str, Optional[str]],
+) -> Dict[str, Optional[str]]:
+    if info.get("duration") or not info.get("blurb"):
+        return info
+    match = re.match(
+        r"^\s*(?P<duration>\d{1,2}h(?:\d{2})?)\b\s*",
+        info["blurb"] or "",
+        flags=re.IGNORECASE,
+    )
+    if not match:
+        return info
+    recovered = dict(info)
+    recovered["duration"] = match.group("duration")
+    recovered["blurb"] = (info["blurb"] or "")[match.end():].strip() or None
+    return recovered
+
+
 def extract_movie_blurbs(texts: List[str]) -> Dict[str, Dict[str, Optional[str]]]:
     blurbs: Dict[str, Dict[str, Optional[str]]] = {}
     for page_text in texts:
@@ -162,7 +180,10 @@ def extract_movie_blurbs(texts: List[str]) -> Dict[str, Dict[str, Optional[str]]
                 **(_parse_meta_line(current_meta) if current_meta else {}),
                 "source": "pdf",
             }
-    return blurbs
+    return {
+        title: _recover_leading_duration(info)
+        for title, info in blurbs.items()
+    }
 
 
 def build_movies_from_texts(
@@ -175,13 +196,16 @@ def build_movies_from_texts(
     blurbs = extract_movie_blurbs(texts)
     blurb_titles = list(blurbs.keys())
 
-    tmdb_cache: Dict[str, Dict[str, Optional[str]]] = {}
+    tmdb_cache: Dict[str, Dict[str, Any]] = {}
 
     movies: List[Dict[str, Any]] = []
     for title in screening_titles:
         matched = _best_match_title(title, blurb_titles)
         blurb_info = blurbs.get(matched) if matched else None
-        tmdb_info: Dict[str, Optional[str]] = {}
+        tmdb_info: Dict[str, Any] = {
+            "tmdb_id": None,
+            "tmdb_lookup_status": "not_requested",
+        }
         if tmdb_key:
             if title not in tmdb_cache:
                 tmdb_cache[title] = fetch_tmdb_details(title, tmdb_key)
@@ -189,6 +213,8 @@ def build_movies_from_texts(
 
         entry: Dict[str, Any] = {
             "movie_title": title,
+            "tmdb_id": tmdb_info.get("tmdb_id"),
+            "tmdb_lookup_status": tmdb_info.get("tmdb_lookup_status"),
             "original_title": tmdb_info.get("original_title"),
             "original_language": tmdb_info.get("original_language"),
             "director": None,
@@ -206,14 +232,14 @@ def build_movies_from_texts(
 
         if blurb_info:
             entry.update({
-                "director": blurb_info.get("director"),
-                "cast": blurb_info.get("cast"),
-                "genre": blurb_info.get("genre"),
-                "duration": blurb_info.get("duration"),
-                "blurb": blurb_info.get("blurb"),
+                "director": blurb_info.get("director") or tmdb_info.get("director"),
+                "cast": blurb_info.get("cast") or tmdb_info.get("cast"),
+                "genre": blurb_info.get("genre") or tmdb_info.get("genre"),
+                "duration": blurb_info.get("duration") or tmdb_info.get("duration"),
+                "blurb": blurb_info.get("blurb") or tmdb_info.get("blurb"),
                 "source": "pdf",
             })
-        elif tmdb_info:
+        elif tmdb_info.get("tmdb_lookup_status") == "matched":
             entry.update({
                 "director": tmdb_info.get("director"),
                 "cast": tmdb_info.get("cast"),
