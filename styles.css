@@ -165,7 +165,7 @@ body {
 
 .day-schedule .showtime {
   display: grid;
-  grid-template-columns: 3.2em minmax(0,1fr) auto;
+  grid-template-columns: 3.2em minmax(0,1fr);
 }
 
 .day-schedule .showtime__title {
@@ -173,9 +173,17 @@ body {
   grid-row: 1;
 }
 
-.day-schedule .showtime__cinema {
-  grid-column: 3;
-  color: var(--muted);
+.day-cinema {
+  margin: 0;
+  color: #983b17;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.day-schedule + .day-schedule {
+  margin-top: 8px;
+  padding-top: 14px;
+  border-top: 1px solid var(--stroke);
 }
 
 .results .group__header {
@@ -206,11 +214,6 @@ body {
     row-gap: 2px;
   }
 
-  .day-schedule .showtime__cinema {
-    grid-column: 2;
-    grid-row: 2;
-    font-size: 0.9rem;
-  }
 }
 
 #browseFilms {

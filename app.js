@@ -411,7 +411,7 @@ const buildFilteredList = () => {
 // Rendering (DOM creation & updates)
 // ==================================================
 
-const buildShowtimeRow = (item) => {
+const buildShowtimeRow = (item, groupedByCinema) => {
   const row = document.createElement('div');
   row.className = 'showtime';
   const time = document.createElement('div');
@@ -427,7 +427,7 @@ const buildShowtimeRow = (item) => {
     link.href = movieUrl(item.movie_title);
     link.textContent = item.movie_title;
     label.appendChild(link);
-  } else {
+  } else if (!groupedByCinema) {
     label.textContent = formatCinemaName(item.cinema);
   }
   if (item.version) {
@@ -436,13 +436,7 @@ const buildShowtimeRow = (item) => {
     version.textContent = item.version;
     label.appendChild(version);
   }
-  row.appendChild(label);
-  if (!state.film && state.cinemaFilters.size !== 1) {
-    const cinema = document.createElement('div');
-    cinema.className = 'showtime__cinema';
-    cinema.textContent = formatCinemaName(item.cinema);
-    row.appendChild(cinema);
-  }
+  if (label.hasChildNodes()) row.appendChild(label);
   return row;
 };
 
@@ -471,10 +465,26 @@ const renderDateGroups = (groups) => {
     header.appendChild(titleEl);
     container.appendChild(header);
 
-    const list = document.createElement('div');
-    list.className = 'showtimes day-schedule';
-    items.forEach(item => list.appendChild(buildShowtimeRow(item)));
-    container.appendChild(list);
+    // An empty cinema selection means all venues. Keep the selector's order.
+    const groupedByCinema = state.cinemaFilters.size !== 1;
+    const byCinema = groupBy(items, item => item.cinema);
+    for (const cinema of cinemas) {
+      const screenings = byCinema.get(cinema);
+      if (!screenings) continue;
+
+      const list = document.createElement('div');
+      list.className = 'showtimes day-schedule';
+      if (groupedByCinema) {
+        const heading = document.createElement('h3');
+        heading.className = 'day-cinema';
+        heading.textContent = formatCinemaName(cinema);
+        list.appendChild(heading);
+      }
+      for (const item of screenings) {
+        list.appendChild(buildShowtimeRow(item, groupedByCinema));
+      }
+      container.appendChild(list);
+    }
 
     resultsEl.appendChild(container);
   });
