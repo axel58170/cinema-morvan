@@ -14,7 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20251222a" />
+    <link rel="stylesheet" href="styles.css?v=20261214k" />
   </head>
   <body>
     <div class="page">
@@ -29,25 +29,17 @@
           <p class="eyebrow">Programme</p>
           <h1>Programme cinéma</h1>
           <p class="subhead">
-            Explorez les séances du Morvan par cinéma, par date ou par film. Recherchez, filtrez et partagez
-            en un clin d’œil.
+            Retrouvez les séances des quatre cinémas du Morvan.
           </p>
         </div>
       </header>
 
-      <section class="controls-panel" aria-live="polite">
+      <div id="toolbarOrigin" aria-hidden="true"></div>
+      <section class="controls-panel programme-controls" aria-label="Affichage des séances">
+        <div class="cinema-choices" id="cinemaFilters" role="group" aria-label="Mes cinémas"></div>
         <div class="controls-topbar">
-          <div class="segment" role="tablist" aria-label="Modes d’affichage">
-            <button class="segment__btn" role="tab" aria-selected="true" data-mode="film">
-              Par film
-            </button>
-            <button class="segment__btn" role="tab" aria-selected="false" data-mode="cinema">
-              Par cinéma
-            </button>
-            <button class="segment__btn" role="tab" aria-selected="false" data-mode="date">
-              Par date
-            </button>
-          </div>
+          <button type="button" id="browseFilms">Tous les films</button>
+          <button type="button" id="allFilms" hidden>← Tous les films</button>
           <button class="filters-toggle" id="openFilters" type="button">
             <span class="filters-toggle__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -68,65 +60,21 @@
               </div>
 
               <div class="filters-sheet__body">
-                <div class="filters">
-                  <label class="field">
-                    <span>Film</span>
-                    <div class="movie-select">
-                    <button type="button" class="movie-select__toggle" id="movieToggleAll">
-                      Tout désélectionner
-                    </button>
-                    <div class="checkbox-group" id="movieFilter"></div>
-                  </div>
-                </label>
-
-                  <label class="field">
-                    <span>Version</span>
-                    <div class="dropdown" data-dropdown="version">
-                      <button
-                        type="button"
-                        class="dropdown__button"
-                        id="versionDropdownButton"
-                        aria-haspopup="true"
-                        aria-expanded="false"
-                      >
-                        Toutes les versions
-                      </button>
-                      <div class="dropdown__panel" id="versionDropdownPanel">
-                        <div class="checkbox-group" id="versionFilter">
-                          <label class="checkbox">
-                            <input type="checkbox" id="vfFilter" checked />
-                            <span>VF</span>
-                          </label>
-                          <label class="checkbox">
-                            <input type="checkbox" id="vostFilter" checked />
-                            <span>VOST</span>
-                          </label>
-                          <label class="checkbox">
-                            <input type="checkbox" id="vofFilter" checked />
-                            <span>VOF</span>
-                          </label>
-                        </div>
-                      </div>
-                    </div>
+                <div class="filters-sheet__section" role="group" aria-labelledby="versionsTitle">
+                  <p class="filters-sheet__label" id="versionsTitle">Afficher les séances</p>
+                  <label class="checkbox filters-sheet__toggle">
+                    <input type="checkbox" id="vfFilter" checked />
+                    <span>Doublées en français (VF)</span>
                   </label>
-
-                  <label class="field" id="cinemaFilterWrap">
-                    <span>Cinémas</span>
-                    <div class="dropdown" data-dropdown="cinema">
-                      <button
-                        type="button"
-                        class="dropdown__button"
-                        id="cinemaDropdownButton"
-                        aria-haspopup="true"
-                        aria-expanded="false"
-                      >
-                        Tous les cinémas
-                      </button>
-                      <div class="dropdown__panel" id="cinemaDropdownPanel">
-                        <div class="checkbox-group" id="cinemaFilters"></div>
-                      </div>
-                    </div>
+                  <label class="checkbox filters-sheet__toggle">
+                    <input type="checkbox" id="vostFilter" checked />
+                    <span>Sous-titrées (VOST)</span>
                   </label>
+                  <label class="checkbox filters-sheet__toggle">
+                    <input type="checkbox" id="vofFilter" checked />
+                    <span>En français d’origine (VOF)</span>
+                  </label>
+                  <p class="filters-sheet__label">Les séances sans version connue restent visibles.</p>
                 </div>
                 <div class="filters-sheet__section">
                   <p class="filters-sheet__label">Période</p>
@@ -145,7 +93,17 @@
       </section>
 
       <main>
-        <section class="results" id="results"></section>
+        <input hidden type="search" id="filmSearch" aria-label="Rechercher un film" placeholder="Rechercher un film…" autocomplete="off">
+        <article class="group selected-film" id="filmDetails" hidden>
+          <img id="filmPoster" alt="">
+          <div>
+            <h2 id="filmTitle"></h2>
+            <p id="filmMeta"></p>
+            <p id="filmSynopsis"></p>
+            <a id="filmTrailer" target="_blank" rel="noopener noreferrer">Voir la bande-annonce ↗</a>
+          </div>
+        </article>
+        <section class="results" id="results" aria-label="Séances"></section>
       </main>
 
       <footer class="footer">
@@ -163,9 +121,9 @@
       </footer>
     </div>
 
-      <script src="data.js?v=20251222a"></script>
-      <script src="movies.js?v=20251222a"></script>
-      <script src="trailer-utils.js?v=20251222a"></script>
-      <script src="app.js?v=20251222a"></script>
+      <script src="data.js?v=20261214f"></script>
+      <script src="movies.js?v=20261214f"></script>
+      <script src="trailer-utils.js?v=20261214f"></script>
+      <script src="app.js?v=20261214k"></script>
   </body>
 </html>

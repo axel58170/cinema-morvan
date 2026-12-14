@@ -1,1973 +1,2353 @@
-window.PROGRAM_LAST_UPDATED = "2025-12-24T21:19:33+00:00";
+window.PROGRAM_LAST_UPDATED = "2026-12-14T16:28:44.139068+00:00";
 window.PROGRAM = [
   {
     "cinema": "LUZY – Le Vox",
-    "movie_title": "La femme la plus riche du monde",
-    "date": "2025-11-27",
-    "time": "20h",
-    "version": null,
-    "original_title": "La Femme la plus riche du monde",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Cbvff_TBVfo"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "La femme la plus riche du monde",
-    "date": "2025-11-29",
+    "movie_title": "Un bon patron",
+    "date": "2026-12-03",
     "time": "18h",
     "version": null,
-    "original_title": "La Femme la plus riche du monde",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=oxLuvF3C20U",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Cbvff_TBVfo"
+    "original_title": "Un Bon Patron"
   },
   {
     "cinema": "LUZY – Le Vox",
-    "movie_title": "La femme la plus riche du monde",
-    "date": "2025-12-02",
-    "time": "20h",
-    "version": null,
-    "original_title": "La Femme la plus riche du monde",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Cbvff_TBVfo"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "L'étranger - 2h",
-    "date": "2025-11-29",
+    "movie_title": "Un bon patron",
+    "date": "2026-12-05",
     "time": "20h30",
     "version": null,
-    "original_title": null,
-    "original_language": null,
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Imago",
-    "date": "2025-11-27",
-    "time": "18h",
-    "version": "VOST",
-    "original_title": "Imago",
-    "original_language": "cs",
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Imago",
-    "date": "2025-12-01",
-    "time": "20h30",
-    "version": "VOST",
-    "original_title": "Imago",
-    "original_language": "cs",
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Arco",
-    "date": "2025-11-29",
-    "time": "16h",
-    "version": null,
-    "original_title": "Arco",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=oxLuvF3C20U",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=e4RrOe8IbI8"
+    "original_title": "Un Bon Patron"
   },
   {
     "cinema": "LUZY – Le Vox",
-    "movie_title": "Le mariage de Verida",
-    "date": "2025-12-02",
-    "time": "18h",
-    "version": "VOST",
-    "original_title": "Flesh Out",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=4XMHwJDu5tI"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "La femme la plus riche du monde",
-    "date": "2025-11-28",
-    "time": "20h30",
-    "version": null,
-    "original_title": "La Femme la plus riche du monde",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Cbvff_TBVfo"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "L'étranger - 2h",
-    "date": "2025-11-28",
+    "movie_title": "Un bon patron",
+    "date": "2026-12-08",
     "time": "18h",
     "version": null,
-    "original_title": null,
-    "original_language": null,
-    "yt_trailer_url": null
+    "yt_trailer_url": "https://www.youtube.com/watch?v=oxLuvF3C20U",
+    "original_language": "fr",
+    "original_title": "Un Bon Patron"
   },
   {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Imago",
-    "date": "2025-11-27",
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "L'affaire Marie-Claire",
+    "date": "2026-12-03",
     "time": "20h",
-    "version": "VOST",
-    "original_title": "Imago",
-    "original_language": "cs",
-    "yt_trailer_url": null
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=v5U17gR-M8k",
+    "original_language": "fr",
+    "original_title": "L’Affaire Marie-Claire"
   },
   {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "La femme la plus riche du monde",
-    "date": "2025-11-27",
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "L'affaire Marie-Claire",
+    "date": "2026-12-04",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=v5U17gR-M8k",
+    "original_language": "fr",
+    "original_title": "L’Affaire Marie-Claire"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "L'affaire Marie-Claire",
+    "date": "2026-12-06",
     "time": "17h",
     "version": null,
-    "original_title": "La Femme la plus riche du monde",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=v5U17gR-M8k",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Cbvff_TBVfo"
+    "original_title": "L’Affaire Marie-Claire"
   },
   {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "La femme la plus riche du monde",
-    "date": "2025-11-28",
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "L'affaire Marie-Claire",
+    "date": "2026-12-07",
     "time": "20h30",
     "version": null,
-    "original_title": "La Femme la plus riche du monde",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=v5U17gR-M8k",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Cbvff_TBVfo"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "L'étranger - 2h",
-    "date": "2025-11-28",
-    "time": "18h",
-    "version": null,
-    "original_title": null,
-    "original_language": null,
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "L'étranger - 2h",
-    "date": "2025-12-02",
-    "time": "17h30",
-    "version": null,
-    "original_title": null,
-    "original_language": null,
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Arco",
-    "date": "2025-12-02",
-    "time": "20h",
-    "version": null,
-    "original_title": "Arco",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=e4RrOe8IbI8"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "La femme la plus riche du monde",
-    "date": "2025-11-29",
-    "time": "20h30",
-    "version": null,
-    "original_title": "La Femme la plus riche du monde",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Cbvff_TBVfo"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "La femme la plus riche du monde",
-    "date": "2025-12-01",
-    "time": "18h",
-    "version": null,
-    "original_title": "La Femme la plus riche du monde",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Cbvff_TBVfo"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "L'étranger - 2h",
-    "date": "2025-11-27",
-    "time": "20h",
-    "version": null,
-    "original_title": null,
-    "original_language": null,
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "L'étranger - 2h",
-    "date": "2025-11-29",
-    "time": "18h",
-    "version": null,
-    "original_title": null,
-    "original_language": null,
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "L'étranger - 2h",
-    "date": "2025-12-02",
-    "time": "14h15",
-    "version": null,
-    "original_title": null,
-    "original_language": null,
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Imago",
-    "date": "2025-11-27",
-    "time": "18h",
-    "version": "VOST",
-    "original_title": "Imago",
-    "original_language": "cs",
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Imago",
-    "date": "2025-12-01",
-    "time": "20h30",
-    "version": "VOST",
-    "original_title": "Imago",
-    "original_language": "cs",
-    "yt_trailer_url": null
+    "original_title": "L’Affaire Marie-Claire"
   },
   {
     "cinema": "LUZY – Le Vox",
-    "movie_title": "L'inconnu de la grande Arche",
-    "date": "2025-12-03",
-    "time": "19h",
-    "version": null,
-    "original_title": "L'Inconnu de la Grande Arche",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=br4gZkvwQps"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "L'inconnu de la grande Arche",
-    "date": "2025-12-06",
-    "time": "20h30",
-    "version": null,
-    "original_title": "L'Inconnu de la Grande Arche",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=br4gZkvwQps"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "L'inconnu de la grande Arche",
-    "date": "2025-12-07",
-    "time": "18h",
-    "version": null,
-    "original_title": "L'Inconnu de la Grande Arche",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=br4gZkvwQps"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "L'incroyable femme des neiges",
-    "date": "2025-12-04",
-    "time": "18h",
-    "version": null,
-    "original_title": "L'Incroyable femme des neiges",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=DjBZmWtsqhY"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "L'incroyable femme des neiges",
-    "date": "2025-12-05",
-    "time": "20h",
-    "version": null,
-    "original_title": "L'Incroyable femme des neiges",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=DjBZmWtsqhY"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "L'incroyable femme des neiges",
-    "date": "2025-12-09",
-    "time": "20h30",
-    "version": null,
-    "original_title": "L'Incroyable femme des neiges",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=DjBZmWtsqhY"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Deux procureurs",
-    "date": "2025-12-06",
-    "time": "18h",
-    "version": "VOST",
-    "original_title": "Zwei Staatsanwälte",
-    "original_language": "ru",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AoZpxL2rI2M"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Deux procureurs",
-    "date": "2025-12-07",
-    "time": "20h30",
-    "version": "VOST",
-    "original_title": "Zwei Staatsanwälte",
-    "original_language": "ru",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AoZpxL2rI2M"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Deux procureurs",
-    "date": "2025-12-09",
-    "time": "18h",
-    "version": "VOST",
-    "original_title": "Zwei Staatsanwälte",
-    "original_language": "ru",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AoZpxL2rI2M"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "The neon people",
-    "date": "2025-12-04",
-    "time": "20h",
-    "version": "VOST",
-    "original_title": "The Neon People",
-    "original_language": "en",
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "The neon people",
-    "date": "2025-12-05",
-    "time": "17h30",
-    "version": "VOST",
-    "original_title": "The Neon People",
-    "original_language": "en",
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Chasse gardée 2 - AVP",
-    "date": "2025-12-07",
+    "movie_title": "Le Noël d'Ernest et Célestine",
+    "date": "2026-12-02",
     "time": "16h",
     "version": null,
-    "original_title": null,
-    "original_language": null,
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "L'inconnu de la grande Arche",
-    "date": "2025-12-03",
-    "time": "20h",
-    "version": null,
-    "original_title": "L'Inconnu de la Grande Arche",
+    "yt_trailer_url": null,
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=br4gZkvwQps"
+    "original_title": "Le Noël d'Ernest et Célestine"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Le Noël d'Ernest et Célestine",
+    "date": "2026-12-05",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": "fr",
+    "original_title": "Le Noël d'Ernest et Célestine"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Le Noël d'Ernest et Célestine",
+    "date": "2026-12-06",
+    "time": "10h30",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": "fr",
+    "original_title": "Le Noël d'Ernest et Célestine"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Wild Horse Nine",
+    "date": "2026-12-02",
+    "time": "19h30",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=UuSVHYjtkcs",
+    "original_language": "en",
+    "original_title": "Wild Horse Nine"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Wild Horse Nine",
+    "date": "2026-12-04",
+    "time": "20h30",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=UuSVHYjtkcs",
+    "original_language": "en",
+    "original_title": "Wild Horse Nine"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Wild Horse Nine",
+    "date": "2026-12-05",
+    "time": "18h",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=UuSVHYjtkcs",
+    "original_language": "en",
+    "original_title": "Wild Horse Nine"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Wild Horse Nine",
+    "date": "2026-12-06",
+    "time": "20h",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=UuSVHYjtkcs",
+    "original_language": "en",
+    "original_title": "Wild Horse Nine"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Wild Horse Nine",
+    "date": "2026-12-08",
+    "time": "20h",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=UuSVHYjtkcs",
+    "original_language": "en",
+    "original_title": "Wild Horse Nine"
   },
   {
     "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "L'inconnu de la grande Arche",
-    "date": "2025-12-05",
+    "movie_title": "Un bon patron",
+    "date": "2026-12-03",
     "time": "18h",
     "version": null,
-    "original_title": "L'Inconnu de la Grande Arche",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=oxLuvF3C20U",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=br4gZkvwQps"
+    "original_title": "Un Bon Patron"
   },
   {
     "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "L'inconnu de la grande Arche",
-    "date": "2025-12-07",
-    "time": "16h30",
+    "movie_title": "Un bon patron",
+    "date": "2026-12-04",
+    "time": "18h30",
     "version": null,
-    "original_title": "L'Inconnu de la Grande Arche",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=oxLuvF3C20U",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=br4gZkvwQps"
+    "original_title": "Un Bon Patron"
   },
   {
     "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "L'incroyable femme des neiges",
-    "date": "2025-12-05",
-    "time": "20h",
-    "version": null,
-    "original_title": "L'Incroyable femme des neiges",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=DjBZmWtsqhY"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "L'incroyable femme des neiges",
-    "date": "2025-12-07",
+    "movie_title": "Un bon patron",
+    "date": "2026-12-06",
     "time": "14h30",
     "version": null,
-    "original_title": "L'Incroyable femme des neiges",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=oxLuvF3C20U",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=DjBZmWtsqhY"
+    "original_title": "Un Bon Patron"
   },
   {
     "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Deux procureurs",
-    "date": "2025-12-03",
-    "time": "17h30",
-    "version": "VOST",
-    "original_title": "Zwei Staatsanwälte",
-    "original_language": "ru",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AoZpxL2rI2M"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Deux procureurs",
-    "date": "2025-12-08",
-    "time": "20h",
-    "version": "VOST",
-    "original_title": "Zwei Staatsanwälte",
-    "original_language": "ru",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AoZpxL2rI2M"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "The neon people",
-    "date": "2025-12-04",
-    "time": "20h",
-    "version": "VOST",
-    "original_title": "The Neon People",
-    "original_language": "en",
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "The neon people",
-    "date": "2025-12-07",
-    "time": "18h30",
-    "version": "VOST",
-    "original_title": "The Neon People",
-    "original_language": "en",
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Fous divers",
-    "date": "2025-12-06",
-    "time": "20h",
-    "version": null,
-    "original_title": null,
-    "original_language": null,
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "L'inconnu de la grande Arche",
-    "date": "2025-12-03",
-    "time": "16h",
-    "version": null,
-    "original_title": "L'Inconnu de la Grande Arche",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=br4gZkvwQps"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "L'inconnu de la grande Arche",
-    "date": "2025-12-06",
+    "movie_title": "L'affaire Marie-Claire",
+    "date": "2026-12-04",
     "time": "20h30",
     "version": null,
-    "original_title": "L'Inconnu de la Grande Arche",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=v5U17gR-M8k",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=br4gZkvwQps"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "L'inconnu de la grande Arche",
-    "date": "2025-12-08",
-    "time": "16h",
-    "version": null,
-    "original_title": "L'Inconnu de la Grande Arche",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=br4gZkvwQps"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "L'inconnu de la grande Arche",
-    "date": "2025-12-09",
-    "time": "18h",
-    "version": null,
-    "original_title": "L'Inconnu de la Grande Arche",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=br4gZkvwQps"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "L'incroyable femme des neiges",
-    "date": "2025-12-03",
-    "time": "18h",
-    "version": null,
-    "original_title": "L'Incroyable femme des neiges",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=DjBZmWtsqhY"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "L'incroyable femme des neiges",
-    "date": "2025-12-05",
-    "time": "20h30",
-    "version": null,
-    "original_title": "L'Incroyable femme des neiges",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=DjBZmWtsqhY"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "L'incroyable femme des neiges",
-    "date": "2025-12-06",
-    "time": "16h",
-    "version": null,
-    "original_title": "L'Incroyable femme des neiges",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=DjBZmWtsqhY"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Predator : badlands",
-    "date": "2025-12-09",
-    "time": "20h",
-    "version": "VF",
-    "original_title": "Predator: Badlands",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=R2n_TZgmmPo"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Deux procureurs",
-    "date": "2025-12-03",
-    "time": "20h",
-    "version": "VOST",
-    "original_title": "Zwei Staatsanwälte",
-    "original_language": "ru",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AoZpxL2rI2M"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Deux procureurs",
-    "date": "2025-12-05",
-    "time": "18h",
-    "version": "VOST",
-    "original_title": "Zwei Staatsanwälte",
-    "original_language": "ru",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AoZpxL2rI2M"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Deux procureurs",
-    "date": "2025-12-07",
-    "time": "20h",
-    "version": "VOST",
-    "original_title": "Zwei Staatsanwälte",
-    "original_language": "ru",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AoZpxL2rI2M"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "The neon people",
-    "date": "2025-12-06",
-    "time": "18h",
-    "version": "VOST",
-    "original_title": "The Neon People",
-    "original_language": "en",
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "The neon people",
-    "date": "2025-12-08",
-    "time": "20h",
-    "version": "VOST",
-    "original_title": "The Neon People",
-    "original_language": "en",
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-07",
-    "time": "16h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "L'inconnu de la grande Arche",
-    "date": "2025-12-06",
-    "time": "18h",
-    "version": null,
-    "original_title": "L'Inconnu de la Grande Arche",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=br4gZkvwQps"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "L'inconnu de la grande Arche",
-    "date": "2025-12-08",
-    "time": "18h",
-    "version": null,
-    "original_title": "L'Inconnu de la Grande Arche",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=br4gZkvwQps"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "L'inconnu de la grande Arche",
-    "date": "2025-12-09",
-    "time": "14h15",
-    "version": null,
-    "original_title": "L'Inconnu de la Grande Arche",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=br4gZkvwQps"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "L'incroyable femme des neiges",
-    "date": "2025-12-04",
-    "time": "18h",
-    "version": null,
-    "original_title": "L'Incroyable femme des neiges",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=DjBZmWtsqhY"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "L'incroyable femme des neiges",
-    "date": "2025-12-06",
-    "time": "20h",
-    "version": null,
-    "original_title": "L'Incroyable femme des neiges",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=DjBZmWtsqhY"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Deux procureurs",
-    "date": "2025-12-04",
-    "time": "20h",
-    "version": "VOST",
-    "original_title": "Zwei Staatsanwälte",
-    "original_language": "ru",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AoZpxL2rI2M"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "The neon people",
-    "date": "2025-12-08",
-    "time": "20h",
-    "version": "VOST",
-    "original_title": "The Neon People",
-    "original_language": "en",
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Les pionniers du cinéma - ciné-concert",
-    "date": "2025-12-07",
-    "time": "16h",
-    "version": null,
-    "original_title": null,
-    "original_language": null,
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-11",
-    "time": "18h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-13",
-    "time": "20h30",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-16",
-    "time": "20h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Dossier 137",
-    "date": "2025-12-11",
-    "time": "20h",
-    "version": null,
-    "original_title": "Dossier 137",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Ll17lAq0MWY"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Dossier 137",
-    "date": "2025-12-13",
-    "time": "18h",
-    "version": null,
-    "original_title": "Dossier 137",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Ll17lAq0MWY"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Dossier 137",
-    "date": "2025-12-15",
-    "time": "20h30",
-    "version": null,
-    "original_title": "Dossier 137",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Ll17lAq0MWY"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-10",
-    "time": "18h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-13",
-    "time": "16h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-14",
-    "time": "10h30",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-16",
-    "time": "18h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
+    "original_title": "L’Affaire Marie-Claire"
   },
   {
     "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-10",
-    "time": "20h",
+    "movie_title": "L'affaire Marie-Claire",
+    "date": "2026-12-06",
+    "time": "18h",
     "version": null,
-    "original_title": "Chasse gardée 2",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=v5U17gR-M8k",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
+    "original_title": "L’Affaire Marie-Claire"
   },
   {
     "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-12",
-    "time": "16h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-14",
+    "movie_title": "Le Noël d'Ernest et Célestine",
+    "date": "2026-12-05",
     "time": "17h",
     "version": null,
-    "original_title": "Chasse gardée 2",
+    "yt_trailer_url": null,
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
+    "original_title": "Le Noël d'Ernest et Célestine"
   },
   {
     "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Dossier 137",
-    "date": "2025-12-10",
-    "time": "17h30",
+    "movie_title": "Le Noël d'Ernest et Célestine",
+    "date": "2026-12-06",
+    "time": "16h30",
     "version": null,
-    "original_title": "Dossier 137",
+    "yt_trailer_url": null,
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Ll17lAq0MWY"
+    "original_title": "Le Noël d'Ernest et Célestine"
   },
   {
     "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Dossier 137",
-    "date": "2025-12-12",
+    "movie_title": "Wild Horse Nine",
+    "date": "2026-12-03",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=UuSVHYjtkcs",
+    "original_language": "en",
+    "original_title": "Wild Horse Nine"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Wild Horse Nine",
+    "date": "2026-12-04",
+    "time": "16h",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=UuSVHYjtkcs",
+    "original_language": "en",
+    "original_title": "Wild Horse Nine"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Wild Horse Nine",
+    "date": "2026-12-06",
+    "time": "20h",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=UuSVHYjtkcs",
+    "original_language": "en",
+    "original_title": "Wild Horse Nine"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Merci d'être venu",
+    "date": "2026-12-05",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=gX9-u-PAxxw",
+    "original_language": "fr",
+    "original_title": "Merci d'être venu"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Un bon patron",
+    "date": "2026-12-02",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=oxLuvF3C20U",
+    "original_language": "fr",
+    "original_title": "Un Bon Patron"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Un bon patron",
+    "date": "2026-12-05",
     "time": "20h30",
     "version": null,
-    "original_title": "Dossier 137",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=oxLuvF3C20U",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Ll17lAq0MWY"
+    "original_title": "Un Bon Patron"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Un bon patron",
+    "date": "2026-12-08",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=oxLuvF3C20U",
+    "original_language": "fr",
+    "original_title": "Un Bon Patron"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "The Social Reckoning",
+    "date": "2026-12-08",
+    "time": "20h",
+    "version": "VF",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=nBuhQZfJPJg",
+    "original_language": "en",
+    "original_title": "The Social Reckoning"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "L'affaire Marie-Claire",
+    "date": "2026-12-02",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=v5U17gR-M8k",
+    "original_language": "fr",
+    "original_title": "L’Affaire Marie-Claire"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "L'affaire Marie-Claire",
+    "date": "2026-12-04",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=v5U17gR-M8k",
+    "original_language": "fr",
+    "original_title": "L’Affaire Marie-Claire"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "L'affaire Marie-Claire",
+    "date": "2026-12-07",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=v5U17gR-M8k",
+    "original_language": "fr",
+    "original_title": "L’Affaire Marie-Claire"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Le Noël d'Ernest et Célestine",
+    "date": "2026-12-02",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": "fr",
+    "original_title": "Le Noël d'Ernest et Célestine"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Le Noël d'Ernest et Célestine",
+    "date": "2026-12-05",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": "fr",
+    "original_title": "Le Noël d'Ernest et Célestine"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Le Noël d'Ernest et Célestine",
+    "date": "2026-12-06",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": "fr",
+    "original_title": "Le Noël d'Ernest et Célestine"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Wild Horse Nine",
+    "date": "2026-12-05",
+    "time": "18h",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=UuSVHYjtkcs",
+    "original_language": "en",
+    "original_title": "Wild Horse Nine"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Wild Horse Nine",
+    "date": "2026-12-07",
+    "time": "18h",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=UuSVHYjtkcs",
+    "original_language": "en",
+    "original_title": "Wild Horse Nine"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Un bon patron",
+    "date": "2026-12-03",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=oxLuvF3C20U",
+    "original_language": "fr",
+    "original_title": "Un Bon Patron"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Un bon patron",
+    "date": "2026-12-05",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=oxLuvF3C20U",
+    "original_language": "fr",
+    "original_title": "Un Bon Patron"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Un bon patron",
+    "date": "2026-12-08",
+    "time": "14h15",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=oxLuvF3C20U",
+    "original_language": "fr",
+    "original_title": "Un Bon Patron"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "L'affaire Marie-Claire",
+    "date": "2026-12-03",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=v5U17gR-M8k",
+    "original_language": "fr",
+    "original_title": "L’Affaire Marie-Claire"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "L'affaire Marie-Claire",
+    "date": "2026-12-07",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=v5U17gR-M8k",
+    "original_language": "fr",
+    "original_title": "L’Affaire Marie-Claire"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Wild Horse Nine",
+    "date": "2026-12-05",
+    "time": "17h30",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=UuSVHYjtkcs",
+    "original_language": "en",
+    "original_title": "Wild Horse Nine"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Wild Horse Nine",
+    "date": "2026-12-07",
+    "time": "20h",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=UuSVHYjtkcs",
+    "original_language": "en",
+    "original_title": "Wild Horse Nine"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Charlot Festival",
+    "date": "2026-12-06",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": null,
+    "original_title": null
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Le Mystère Lucy Lost",
+    "date": "2026-12-02",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6s4q4BuJPyA",
+    "original_language": "fr",
+    "original_title": "Le Mystère Lucy Lost"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Il faut brûler maman",
+    "date": "2026-12-09",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=deJSWzIU1H0",
+    "original_language": "fr",
+    "original_title": "Il faut brûler maman"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Il faut brûler maman",
+    "date": "2026-12-12",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=deJSWzIU1H0",
+    "original_language": "fr",
+    "original_title": "Il faut brûler maman"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Il faut brûler maman",
+    "date": "2026-12-15",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=deJSWzIU1H0",
+    "original_language": "fr",
+    "original_title": "Il faut brûler maman"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Ce qui nous mène à toi",
+    "date": "2026-12-10",
+    "time": "17h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=euAlFFqoPL8",
+    "original_language": "fr",
+    "original_title": "Ce qui nous mène à toi"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Ce qui nous mène à toi",
+    "date": "2026-12-11",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=euAlFFqoPL8",
+    "original_language": "fr",
+    "original_title": "Ce qui nous mène à toi"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Ce qui nous mène à toi",
+    "date": "2026-12-13",
+    "time": "19h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=euAlFFqoPL8",
+    "original_language": "fr",
+    "original_title": "Ce qui nous mène à toi"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Ce qui nous mène à toi",
+    "date": "2026-12-15",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=euAlFFqoPL8",
+    "original_language": "fr",
+    "original_title": "Ce qui nous mène à toi"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Scrooge",
+    "date": "2026-12-09",
+    "time": "20h",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=Vqj6wsUoXP8",
+    "original_language": "en",
+    "original_title": "Ebenezer"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Scrooge",
+    "date": "2026-12-12",
+    "time": "17h30",
+    "version": "VF",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=Vqj6wsUoXP8",
+    "original_language": "en",
+    "original_title": "Ebenezer"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Scrooge",
+    "date": "2026-12-13",
+    "time": "16h",
+    "version": "VF",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=Vqj6wsUoXP8",
+    "original_language": "en",
+    "original_title": "Ebenezer"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "L'armée du crime",
+    "date": "2026-12-10",
+    "time": "19h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=vUmZswF68BU",
+    "original_language": "fr",
+    "original_title": "L'Armée du crime"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "À jamais les premières",
+    "date": "2026-12-11",
+    "time": "18h",
+    "version": "VOST",
+    "yt_trailer_url": null,
+    "original_language": "es",
+    "original_title": "Pioneras: solo querían jugar"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "À jamais les premières",
+    "date": "2026-12-14",
+    "time": "20h30",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": "es",
+    "original_title": "Pioneras: solo querían jugar"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Le Noël d'Ernest et Célestine",
+    "date": "2026-12-09",
+    "time": "10h30",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": "fr",
+    "original_title": "Le Noël d'Ernest et Célestine"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Le Noël d'Ernest et Célestine",
+    "date": "2026-12-12",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": "fr",
+    "original_title": "Le Noël d'Ernest et Célestine"
   },
   {
     "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Dossier 137",
-    "date": "2025-12-14",
+    "movie_title": "Il faut brûler maman",
+    "date": "2026-12-09",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=deJSWzIU1H0",
+    "original_language": "fr",
+    "original_title": "Il faut brûler maman"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Il faut brûler maman",
+    "date": "2026-12-11",
+    "time": "20h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=deJSWzIU1H0",
+    "original_language": "fr",
+    "original_title": "Il faut brûler maman"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Il faut brûler maman",
+    "date": "2026-12-15",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=deJSWzIU1H0",
+    "original_language": "fr",
+    "original_title": "Il faut brûler maman"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "L'âge d'or",
+    "date": "2026-12-10",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=SyRKg_jaJoc",
+    "original_language": "fr",
+    "original_title": "L'Âge d'Or"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "L'âge d'or",
+    "date": "2026-12-11",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=SyRKg_jaJoc",
+    "original_language": "fr",
+    "original_title": "L'Âge d'Or"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Scrooge",
+    "date": "2026-12-09",
+    "time": "20h",
+    "version": "VF",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=Vqj6wsUoXP8",
+    "original_language": "en",
+    "original_title": "Ebenezer"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Scrooge",
+    "date": "2026-12-13",
+    "time": "17h",
+    "version": "VF",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=Vqj6wsUoXP8",
+    "original_language": "en",
+    "original_title": "Ebenezer"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "À jamais les premières",
+    "date": "2026-12-13",
+    "time": "19h30",
+    "version": "VOST",
+    "yt_trailer_url": null,
+    "original_language": "es",
+    "original_title": "Pioneras: solo querían jugar"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "À jamais les premières",
+    "date": "2026-12-15",
+    "time": "15h30",
+    "version": "VOST",
+    "yt_trailer_url": null,
+    "original_language": "es",
+    "original_title": "Pioneras: solo querían jugar"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "La faille",
+    "date": "2026-12-12",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": "fr",
+    "original_title": "La Faille"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Le Noël d'Ernest et Célestine",
+    "date": "2026-12-09",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": "fr",
+    "original_title": "Le Noël d'Ernest et Célestine"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Le Noël d'Ernest et Célestine",
+    "date": "2026-12-13",
+    "time": "15h30",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": "fr",
+    "original_title": "Le Noël d'Ernest et Célestine"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Il faut brûler maman",
+    "date": "2026-12-09",
+    "time": "18h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=deJSWzIU1H0",
+    "original_language": "fr",
+    "original_title": "Il faut brûler maman"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Il faut brûler maman",
+    "date": "2026-12-12",
+    "time": "20h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=deJSWzIU1H0",
+    "original_language": "fr",
+    "original_title": "Il faut brûler maman"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Il faut brûler maman",
+    "date": "2026-12-14",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=deJSWzIU1H0",
+    "original_language": "fr",
+    "original_title": "Il faut brûler maman"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Il faut brûler maman",
+    "date": "2026-12-15",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=deJSWzIU1H0",
+    "original_language": "fr",
+    "original_title": "Il faut brûler maman"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Godzilla Minus Zero",
+    "date": "2026-12-15",
+    "time": "20h",
+    "version": "VF",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=XOG1U3Dx9qk",
+    "original_language": "ja",
+    "original_title": "ゴジラ-0.0"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Ce qui nous mène à toi",
+    "date": "2026-12-09",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=euAlFFqoPL8",
+    "original_language": "fr",
+    "original_title": "Ce qui nous mène à toi"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Ce qui nous mène à toi",
+    "date": "2026-12-10",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=euAlFFqoPL8",
+    "original_language": "fr",
+    "original_title": "Ce qui nous mène à toi"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Ce qui nous mène à toi",
+    "date": "2026-12-14",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=euAlFFqoPL8",
+    "original_language": "fr",
+    "original_title": "Ce qui nous mène à toi"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Scrooge",
+    "date": "2026-12-09",
+    "time": "14h30",
+    "version": "VF",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=Vqj6wsUoXP8",
+    "original_language": "en",
+    "original_title": "Ebenezer"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Scrooge",
+    "date": "2026-12-12",
+    "time": "14h",
+    "version": "VF",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=Vqj6wsUoXP8",
+    "original_language": "en",
+    "original_title": "Ebenezer"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Scrooge",
+    "date": "2026-12-12",
+    "time": "18h",
+    "version": "VF",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=Vqj6wsUoXP8",
+    "original_language": "en",
+    "original_title": "Ebenezer"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "La dérive",
+    "date": "2026-12-13",
+    "time": "10h",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": "fr",
+    "original_title": "La Dérive"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Le Noël d'Ernest et Célestine",
+    "date": "2026-12-09",
+    "time": "16h45",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": "fr",
+    "original_title": "Le Noël d'Ernest et Célestine"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Le Noël d'Ernest et Célestine",
+    "date": "2026-12-12",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": "fr",
+    "original_title": "Le Noël d'Ernest et Célestine"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Il faut brûler maman",
+    "date": "2026-12-12",
+    "time": "20h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=deJSWzIU1H0",
+    "original_language": "fr",
+    "original_title": "Il faut brûler maman"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Il faut brûler maman",
+    "date": "2026-12-14",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=deJSWzIU1H0",
+    "original_language": "fr",
+    "original_title": "Il faut brûler maman"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Il faut brûler maman",
+    "date": "2026-12-15",
+    "time": "14h15",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=deJSWzIU1H0",
+    "original_language": "fr",
+    "original_title": "Il faut brûler maman"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "L'âge d'or",
+    "date": "2026-12-10",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=SyRKg_jaJoc",
+    "original_language": "fr",
+    "original_title": "L'Âge d'Or"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "L'âge d'or",
+    "date": "2026-12-14",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=SyRKg_jaJoc",
+    "original_language": "fr",
+    "original_title": "L'Âge d'Or"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Scrooge",
+    "date": "2026-12-10",
+    "time": "20h",
+    "version": "VF",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=Vqj6wsUoXP8",
+    "original_language": "en",
+    "original_title": "Ebenezer"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Scrooge",
+    "date": "2026-12-12",
+    "time": "18h",
+    "version": "VF",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=Vqj6wsUoXP8",
+    "original_language": "en",
+    "original_title": "Ebenezer"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Ceux qui m'aiment prendront le train",
+    "date": "2026-12-13",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=MXspPUBWu_w",
+    "original_language": "fr",
+    "original_title": "Ceux qui m'aiment prendront le train"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Le Noël d'Ernest et Célestine",
+    "date": "2026-12-09",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": "fr",
+    "original_title": "Le Noël d'Ernest et Célestine"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Le Noël d'Ernest et Célestine",
+    "date": "2026-12-12",
+    "time": "16h30",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": "fr",
+    "original_title": "Le Noël d'Ernest et Célestine"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Camembert",
+    "date": "2026-12-18",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=KemlQpBeiJM",
+    "original_language": "fr",
+    "original_title": "Camembert"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Camembert",
+    "date": "2026-12-19",
+    "time": "20h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=KemlQpBeiJM",
+    "original_language": "fr",
+    "original_title": "Camembert"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Camembert",
+    "date": "2026-12-20",
+    "time": "17h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=KemlQpBeiJM",
+    "original_language": "fr",
+    "original_title": "Camembert"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Les braves (Coward)",
+    "date": "2026-12-17",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=EhKCzE7DG58",
+    "original_language": "fr",
+    "original_title": "Les Braves"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Les braves (Coward)",
+    "date": "2026-12-19",
+    "time": "18h15",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=EhKCzE7DG58",
+    "original_language": "fr",
+    "original_title": "Les Braves"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Les braves (Coward)",
+    "date": "2026-12-20",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=EhKCzE7DG58",
+    "original_language": "fr",
+    "original_title": "Les Braves"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Gabin",
+    "date": "2026-12-16",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=e5-OCne8jRs",
+    "original_language": "fr",
+    "original_title": "Gabin"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Gabin",
+    "date": "2026-12-19",
+    "time": "16h15",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=e5-OCne8jRs",
+    "original_language": "fr",
+    "original_title": "Gabin"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Gabin",
+    "date": "2026-12-21",
+    "time": "20h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=e5-OCne8jRs",
+    "original_language": "fr",
+    "original_title": "Gabin"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Fais moi un signe",
+    "date": "2026-12-17",
+    "time": "18h",
+    "version": "VOST",
+    "yt_trailer_url": null,
+    "original_language": "ja",
+    "original_title": "ぼくが生きてる、ふたつの世界"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Fais moi un signe",
+    "date": "2026-12-18",
+    "time": "18h",
+    "version": "VOST",
+    "yt_trailer_url": null,
+    "original_language": "ja",
+    "original_title": "ぼくが生きてる、ふたつの世界"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Billie à la croisée des mondes",
+    "date": "2026-12-16",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6GNIXIzfv94",
+    "original_language": "en",
+    "original_title": "Hexed"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Billie à la croisée des mondes",
+    "date": "2026-12-19",
+    "time": "14h15",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6GNIXIzfv94",
+    "original_language": "en",
+    "original_title": "Hexed"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Billie à la croisée des mondes",
+    "date": "2026-12-20",
+    "time": "15h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6GNIXIzfv94",
+    "original_language": "en",
+    "original_title": "Hexed"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Le voyage du père",
+    "date": "2026-12-17",
+    "time": "15h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=9nfC6hJzZTc",
+    "original_language": "fr",
+    "original_title": "Le Voyage du père"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Gruffalo, de père en fils",
+    "date": "2026-12-22",
+    "time": "10h30",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": "en",
+    "original_title": "Gruffalo, de père en fils"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Camembert",
+    "date": "2026-12-16",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=KemlQpBeiJM",
+    "original_language": "fr",
+    "original_title": "Camembert"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Camembert",
+    "date": "2026-12-18",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=KemlQpBeiJM",
+    "original_language": "fr",
+    "original_title": "Camembert"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Camembert",
+    "date": "2026-12-20",
     "time": "19h30",
     "version": null,
-    "original_title": "Dossier 137",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=KemlQpBeiJM",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Ll17lAq0MWY"
+    "original_title": "Camembert"
   },
   {
     "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-10",
-    "time": "15h30",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-12",
+    "movie_title": "Les braves (Coward)",
+    "date": "2026-12-17",
     "time": "18h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=EhKCzE7DG58",
+    "original_language": "fr",
+    "original_title": "Les Braves"
   },
   {
     "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-14",
+    "movie_title": "Les braves (Coward)",
+    "date": "2026-12-18",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=EhKCzE7DG58",
+    "original_language": "fr",
+    "original_title": "Les Braves"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Gabin",
+    "date": "2026-12-18",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=e5-OCne8jRs",
+    "original_language": "fr",
+    "original_title": "Gabin"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Gabin",
+    "date": "2026-12-21",
+    "time": "17h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=e5-OCne8jRs",
+    "original_language": "fr",
+    "original_title": "Gabin"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Fais moi un signe",
+    "date": "2026-12-16",
+    "time": "20h",
+    "version": "VOST",
+    "yt_trailer_url": null,
+    "original_language": "ja",
+    "original_title": "ぼくが生きてる、ふたつの世界"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Fais moi un signe",
+    "date": "2026-12-22",
+    "time": "18h",
+    "version": "VOST",
+    "yt_trailer_url": null,
+    "original_language": "ja",
+    "original_title": "ぼくが生きてる、ふたつの世界"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Billie à la croisée des mondes",
+    "date": "2026-12-16",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6GNIXIzfv94",
+    "original_language": "en",
+    "original_title": "Hexed"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Billie à la croisée des mondes",
+    "date": "2026-12-20",
+    "time": "17h15",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6GNIXIzfv94",
+    "original_language": "en",
+    "original_title": "Hexed"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Gruffalo, de père en fils",
+    "date": "2026-12-20",
+    "time": "10h30",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": "en",
+    "original_title": "Gruffalo, de père en fils"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "The Baltimorons - Noël à Baltimore",
+    "date": "2026-12-20",
     "time": "15h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
+    "version": "VOST",
+    "yt_trailer_url": null,
     "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
+    "original_title": "The Baltimorons"
   },
   {
     "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-10",
-    "time": "20h30",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-12",
-    "time": "16h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-15",
-    "time": "16h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-16",
-    "time": "20h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Dossier 137",
-    "date": "2025-12-10",
-    "time": "18h",
-    "version": null,
-    "original_title": "Dossier 137",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Ll17lAq0MWY"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Dossier 137",
-    "date": "2025-12-12",
-    "time": "20h",
-    "version": null,
-    "original_title": "Dossier 137",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Ll17lAq0MWY"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Dossier 137",
-    "date": "2025-12-15",
-    "time": "20h",
-    "version": null,
-    "original_title": "Dossier 137",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Ll17lAq0MWY"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-10",
-    "time": "16h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-12",
-    "time": "18h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-16",
-    "time": "17h30",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-11",
-    "time": "14h15",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-13",
-    "time": "20h30",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-15",
-    "time": "18h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-16",
-    "time": "14h15",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Dossier 137",
-    "date": "2025-12-11",
-    "time": "20h",
-    "version": null,
-    "original_title": "Dossier 137",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Ll17lAq0MWY"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Dossier 137",
-    "date": "2025-12-15",
-    "time": "20h",
-    "version": null,
-    "original_title": "Dossier 137",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Ll17lAq0MWY"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-10",
-    "time": "16h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-11",
-    "time": "18h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-13",
-    "time": "18h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Que la bête meure",
-    "date": "2025-12-14",
-    "time": "15h",
-    "version": null,
-    "original_title": "Que la bête meure",
-    "original_language": "fr",
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-18",
+    "movie_title": "Camembert",
+    "date": "2026-12-16",
     "time": "16h30",
     "version": null,
-    "original_title": "Chasse gardée 2",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=KemlQpBeiJM",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
+    "original_title": "Camembert"
   },
   {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-20",
-    "time": "20h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-21",
-    "time": "17h30",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "La voix de Hind Rajab",
-    "date": "2025-12-18",
-    "time": "20h",
-    "version": "VOST",
-    "original_title": "صوت هند رجب",
-    "original_language": "ar",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=E5Fh-IZHtRo"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "La voix de Hind Rajab",
-    "date": "2025-12-20",
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Camembert",
+    "date": "2026-12-17",
     "time": "18h",
-    "version": "VOST",
-    "original_title": "صوت هند رجب",
-    "original_language": "ar",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=E5Fh-IZHtRo"
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=KemlQpBeiJM",
+    "original_language": "fr",
+    "original_title": "Camembert"
   },
   {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "La voix de Hind Rajab",
-    "date": "2025-12-23",
-    "time": "20h",
-    "version": "VOST",
-    "original_title": "صوت هند رجب",
-    "original_language": "ar",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=E5Fh-IZHtRo"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "On vous croit",
-    "date": "2025-12-19",
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Camembert",
+    "date": "2026-12-21",
     "time": "20h",
     "version": null,
-    "original_title": "On vous croit",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=KemlQpBeiJM",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Eirqx1xq2YY"
+    "original_title": "Camembert"
   },
   {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "On vous croit",
-    "date": "2025-12-23",
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Les braves (Coward)",
+    "date": "2026-12-16",
+    "time": "20h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=EhKCzE7DG58",
+    "original_language": "fr",
+    "original_title": "Les Braves"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Les braves (Coward)",
+    "date": "2026-12-18",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=EhKCzE7DG58",
+    "original_language": "fr",
+    "original_title": "Les Braves"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Les braves (Coward)",
+    "date": "2026-12-21",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=EhKCzE7DG58",
+    "original_language": "fr",
+    "original_title": "Les Braves"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Gabin",
+    "date": "2026-12-16",
     "time": "18h30",
     "version": null,
-    "original_title": "On vous croit",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=e5-OCne8jRs",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Eirqx1xq2YY"
+    "original_title": "Gabin"
   },
   {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-18",
-    "time": "18h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-20",
-    "time": "16h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-21",
-    "time": "15h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-23",
-    "time": "16h30",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Jean Valjean",
-    "date": "2025-12-18",
-    "time": "14h30",
-    "version": null,
-    "original_title": "Jean Valjean",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=X3SGsH2nFp8"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-17",
-    "time": "18h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-19",
-    "time": "16h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-21",
-    "time": "19h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "La voix de Hind Rajab",
-    "date": "2025-12-18",
-    "time": "20h",
-    "version": "VOST",
-    "original_title": "صوت هند رجب",
-    "original_language": "ar",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=E5Fh-IZHtRo"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "La voix de Hind Rajab",
-    "date": "2025-12-19",
-    "time": "20h",
-    "version": "VOST",
-    "original_title": "صوت هند رجب",
-    "original_language": "ar",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=E5Fh-IZHtRo"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "On vous croit",
-    "date": "2025-12-17",
-    "time": "20h",
-    "version": null,
-    "original_title": "On vous croit",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Eirqx1xq2YY"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "On vous croit",
-    "date": "2025-12-20",
-    "time": "20h",
-    "version": null,
-    "original_title": "On vous croit",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Eirqx1xq2YY"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-17",
-    "time": "16h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-19",
-    "time": "18h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-21",
-    "time": "15h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Deburau",
-    "date": "2025-12-21",
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Gabin",
+    "date": "2026-12-20",
     "time": "17h",
     "version": null,
-    "original_title": "Deburau",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=e5-OCne8jRs",
     "original_language": "fr",
-    "yt_trailer_url": null
+    "original_title": "Gabin"
   },
   {
     "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-17",
-    "time": "18h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-20",
-    "time": "20h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-21",
-    "time": "17h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "La voix de Hind Rajab",
-    "date": "2025-12-17",
-    "time": "20h",
-    "version": "VOST",
-    "original_title": "صوت هند رجب",
-    "original_language": "ar",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=E5Fh-IZHtRo"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "La voix de Hind Rajab",
-    "date": "2025-12-20",
-    "time": "18h",
-    "version": "VOST",
-    "original_title": "صوت هند رجب",
-    "original_language": "ar",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=E5Fh-IZHtRo"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "On vous croit",
-    "date": "2025-12-19",
-    "time": "20h",
-    "version": null,
-    "original_title": "On vous croit",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Eirqx1xq2YY"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "On vous croit",
-    "date": "2025-12-22",
-    "time": "19h",
-    "version": null,
-    "original_title": "On vous croit",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Eirqx1xq2YY"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-17",
-    "time": "16h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-20",
-    "time": "16h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-22",
-    "time": "17h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "La petite fanfare de Noel",
-    "date": "2025-12-22",
-    "time": "16h",
-    "version": null,
-    "original_title": "La petite fanfare de Noël",
-    "original_language": "fr",
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-20",
-    "time": "20h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-21",
-    "time": "16h30",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-22",
-    "time": "18h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "La voix de Hind Rajab",
-    "date": "2025-12-18",
-    "time": "20h",
-    "version": "VOST",
-    "original_title": "صوت هند رجب",
-    "original_language": "ar",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=E5Fh-IZHtRo"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "On vous croit",
-    "date": "2025-12-18",
-    "time": "18h",
-    "version": null,
-    "original_title": "On vous croit",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Eirqx1xq2YY"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "On vous croit",
-    "date": "2025-12-22",
-    "time": "20h",
-    "version": null,
-    "original_title": "On vous croit",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=Eirqx1xq2YY"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-20",
-    "time": "18h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-21",
+    "movie_title": "Billie à la croisée des mondes",
+    "date": "2026-12-16",
     "time": "14h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6GNIXIzfv94",
     "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
+    "original_title": "Hexed"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Billie à la croisée des mondes",
+    "date": "2026-12-21",
+    "time": "14h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6GNIXIzfv94",
+    "original_language": "en",
+    "original_title": "Hexed"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Billie à la croisée des mondes",
+    "date": "2026-12-21",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6GNIXIzfv94",
+    "original_language": "en",
+    "original_title": "Hexed"
   },
   {
     "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-23",
+    "movie_title": "Camembert",
+    "date": "2026-12-19",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=KemlQpBeiJM",
+    "original_language": "fr",
+    "original_title": "Camembert"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Camembert",
+    "date": "2026-12-21",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=KemlQpBeiJM",
+    "original_language": "fr",
+    "original_title": "Camembert"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Les braves (Coward)",
+    "date": "2026-12-17",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=EhKCzE7DG58",
+    "original_language": "fr",
+    "original_title": "Les Braves"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Les braves (Coward)",
+    "date": "2026-12-21",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=EhKCzE7DG58",
+    "original_language": "fr",
+    "original_title": "Les Braves"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Gabin",
+    "date": "2026-12-17",
+    "time": "20h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=e5-OCne8jRs",
+    "original_language": "fr",
+    "original_title": "Gabin"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Gabin",
+    "date": "2026-12-19",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=e5-OCne8jRs",
+    "original_language": "fr",
+    "original_title": "Gabin"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Billie à la croisée des mondes",
+    "date": "2026-12-20",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6GNIXIzfv94",
+    "original_language": "en",
+    "original_title": "Hexed"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Billie à la croisée des mondes",
+    "date": "2026-12-22",
     "time": "14h15",
-    "version": "VF",
-    "original_title": "Zootopia 2",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6GNIXIzfv94",
     "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
+    "original_title": "Hexed"
   },
   {
     "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "La petite fanfare de Noel",
-    "date": "2025-12-22",
+    "movie_title": "Gruffalo, de père en fils",
+    "date": "2026-12-21",
     "time": "16h",
     "version": null,
-    "original_title": "La petite fanfare de Noël",
-    "original_language": "fr",
-    "yt_trailer_url": null
+    "yt_trailer_url": null,
+    "original_language": "en",
+    "original_title": "Gruffalo, de père en fils"
   },
   {
     "cinema": "LUZY – Le Vox",
-    "movie_title": "Jean Valjean",
-    "date": "2025-12-25",
-    "time": "20h",
-    "version": null,
-    "original_title": "Jean Valjean",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=X3SGsH2nFp8"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Jean Valjean",
-    "date": "2025-12-27",
-    "time": "20h",
-    "version": null,
-    "original_title": "Jean Valjean",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=X3SGsH2nFp8"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Jean Valjean",
-    "date": "2025-12-29",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2026-12-23",
     "time": "18h",
     "version": null,
-    "original_title": "Jean Valjean",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=X3SGsH2nFp8"
+    "original_title": "Changer l'Eau des Fleurs"
   },
   {
     "cinema": "LUZY – Le Vox",
-    "movie_title": "Vie privée",
-    "date": "2025-12-26",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2026-12-24",
+    "time": "13h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2026-12-25",
+    "time": "20h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2026-12-26",
+    "time": "20h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Paper Tiger",
+    "date": "2026-12-26",
+    "time": "18h30",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=IXWOWVBUfko",
+    "original_language": "en",
+    "original_title": "Paper Tiger"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Paper Tiger",
+    "date": "2026-12-28",
     "time": "20h",
-    "version": null,
-    "original_title": "Vie privée",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AYYmazQVIWg"
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=IXWOWVBUfko",
+    "original_language": "en",
+    "original_title": "Paper Tiger"
   },
   {
     "cinema": "LUZY – Le Vox",
-    "movie_title": "Vie privée",
-    "date": "2025-12-28",
-    "time": "17h",
-    "version": null,
-    "original_title": "Vie privée",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AYYmazQVIWg"
+    "movie_title": "Paper Tiger",
+    "date": "2026-12-29",
+    "time": "20h",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=IXWOWVBUfko",
+    "original_language": "en",
+    "original_title": "Paper Tiger"
   },
   {
     "cinema": "LUZY – Le Vox",
-    "movie_title": "Vie privée",
-    "date": "2025-12-30",
+    "movie_title": "Un bon petit soldat",
+    "date": "2026-12-23",
+    "time": "20h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=De3Am0hSQu8",
+    "original_language": "fr",
+    "original_title": "Un bon petit soldat"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Un bon petit soldat",
+    "date": "2026-12-29",
     "time": "18h",
     "version": null,
-    "original_title": "Vie privée",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=De3Am0hSQu8",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AYYmazQVIWg"
+    "original_title": "Un bon petit soldat"
   },
   {
     "cinema": "LUZY – Le Vox",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-27",
+    "movie_title": "Astérix - Le Royaume de Nubie",
+    "date": "2026-12-25",
     "time": "18h",
     "version": null,
-    "original_title": "Chasse gardée 2",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=aLascH50G9E",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
+    "original_title": "Astérix - Le Royaume de Nubie"
   },
   {
     "cinema": "LUZY – Le Vox",
-    "movie_title": "Panique à Noël",
-    "date": "2025-12-26",
+    "movie_title": "Astérix - Le Royaume de Nubie",
+    "date": "2026-12-26",
     "time": "14h30",
-    "version": "VF",
-    "original_title": "Hvis ingen går i fella",
-    "original_language": "no",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=hWyDcDSDa1A"
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=aLascH50G9E",
+    "original_language": "fr",
+    "original_title": "Astérix - Le Royaume de Nubie"
   },
   {
     "cinema": "LUZY – Le Vox",
-    "movie_title": "Panique à Noël",
-    "date": "2025-12-28",
-    "time": "15h",
-    "version": "VF",
-    "original_title": "Hvis ingen går i fella",
-    "original_language": "no",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=hWyDcDSDa1A"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-26",
-    "time": "17h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-27",
-    "time": "16h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "LUZY – Le Vox",
-    "movie_title": "La petite fanfare de Noel",
-    "date": "2025-12-26",
+    "movie_title": "Astérix - Le Royaume de Nubie",
+    "date": "2026-12-29",
     "time": "16h",
     "version": null,
-    "original_title": "La petite fanfare de Noël",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=aLascH50G9E",
     "original_language": "fr",
-    "yt_trailer_url": null
+    "original_title": "Astérix - Le Royaume de Nubie"
   },
   {
     "cinema": "LUZY – Le Vox",
-    "movie_title": "Arco",
-    "date": "2025-12-25",
-    "time": "18h",
-    "version": null,
-    "original_title": "Arco",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=e4RrOe8IbI8"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Jean Valjean",
-    "date": "2025-12-26",
-    "time": "18h",
-    "version": null,
-    "original_title": "Jean Valjean",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=X3SGsH2nFp8"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Jean Valjean",
-    "date": "2025-12-28",
-    "time": "20h",
-    "version": null,
-    "original_title": "Jean Valjean",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=X3SGsH2nFp8"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Vie privée",
-    "date": "2025-12-26",
-    "time": "20h",
-    "version": null,
-    "original_title": "Vie privée",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AYYmazQVIWg"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Vie privée",
-    "date": "2025-12-28",
-    "time": "18h",
-    "version": null,
-    "original_title": "Vie privée",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AYYmazQVIWg"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-27",
-    "time": "20h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Panique à Noël",
-    "date": "2025-12-26",
-    "time": "16h30",
-    "version": "VF",
-    "original_title": "Hvis ingen går i fella",
-    "original_language": "no",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=hWyDcDSDa1A"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Panique à Noël",
-    "date": "2025-12-28",
-    "time": "16h30",
-    "version": "VF",
-    "original_title": "Hvis ingen går i fella",
-    "original_language": "no",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=hWyDcDSDa1A"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-26",
-    "time": "14h30",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-28",
+    "movie_title": "Billie à la croisée des mondes",
+    "date": "2026-12-24",
     "time": "10h30",
-    "version": "VF",
-    "original_title": "Zootopia 2",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6GNIXIzfv94",
     "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
+    "original_title": "Hexed"
   },
   {
-    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
-    "movie_title": "La petite fanfare de Noel",
-    "date": "2025-12-28",
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Billie à la croisée des mondes",
+    "date": "2026-12-25",
     "time": "15h30",
     "version": null,
-    "original_title": "La petite fanfare de Noël",
-    "original_language": "fr",
-    "yt_trailer_url": null
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Jean Valjean",
-    "date": "2025-12-27",
-    "time": "20h",
-    "version": null,
-    "original_title": "Jean Valjean",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=X3SGsH2nFp8"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Jean Valjean",
-    "date": "2025-12-29",
-    "time": "18h",
-    "version": null,
-    "original_title": "Jean Valjean",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=X3SGsH2nFp8"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Jean Valjean",
-    "date": "2025-12-30",
-    "time": "17h",
-    "version": null,
-    "original_title": "Jean Valjean",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=X3SGsH2nFp8"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Vie privée",
-    "date": "2025-12-27",
-    "time": "18h",
-    "version": null,
-    "original_title": "Vie privée",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AYYmazQVIWg"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Vie privée",
-    "date": "2025-12-29",
-    "time": "14h30",
-    "version": null,
-    "original_title": "Vie privée",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AYYmazQVIWg"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Vie privée",
-    "date": "2025-12-29",
-    "time": "20h",
-    "version": null,
-    "original_title": "Vie privée",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AYYmazQVIWg"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-24",
-    "time": "17h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Panique à Noël",
-    "date": "2025-12-24",
-    "time": "15h",
-    "version": "VF",
-    "original_title": "Hvis ingen går i fella",
-    "original_language": "no",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=hWyDcDSDa1A"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Panique à Noël",
-    "date": "2025-12-27",
-    "time": "16h30",
-    "version": "VF",
-    "original_title": "Hvis ingen går i fella",
-    "original_language": "no",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=hWyDcDSDa1A"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-27",
-    "time": "14h30",
-    "version": "VF",
-    "original_title": "Zootopia 2",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6GNIXIzfv94",
     "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
+    "original_title": "Hexed"
   },
   {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-28",
-    "time": "15h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
-    "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
-  },
-  {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Arco",
-    "date": "2025-12-29",
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Billie à la croisée des mondes",
+    "date": "2026-12-26",
     "time": "16h30",
     "version": null,
-    "original_title": "Arco",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=e4RrOe8IbI8"
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6GNIXIzfv94",
+    "original_language": "en",
+    "original_title": "Hexed"
   },
   {
-    "cinema": "CHÂTEAU-CHINON – L’Étoile",
-    "movie_title": "Arco",
-    "date": "2025-12-30",
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Le Mystère Lucy Lost",
+    "date": "2026-12-23",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6s4q4BuJPyA",
+    "original_language": "fr",
+    "original_title": "Le Mystère Lucy Lost"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Le Mystère Lucy Lost",
+    "date": "2026-12-27",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6s4q4BuJPyA",
+    "original_language": "fr",
+    "original_title": "Le Mystère Lucy Lost"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2026-12-23",
+    "time": "20h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2026-12-25",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2026-12-28",
+    "time": "15h45",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2026-12-28",
+    "time": "18h15",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Paper Tiger",
+    "date": "2026-12-23",
+    "time": "18h",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=IXWOWVBUfko",
+    "original_language": "en",
+    "original_title": "Paper Tiger"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Paper Tiger",
+    "date": "2026-12-27",
+    "time": "20h",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=IXWOWVBUfko",
+    "original_language": "en",
+    "original_title": "Paper Tiger"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Un bon petit soldat",
+    "date": "2026-12-28",
+    "time": "20h45",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=De3Am0hSQu8",
+    "original_language": "fr",
+    "original_title": "Un bon petit soldat"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Un bon petit soldat",
+    "date": "2026-12-29",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=De3Am0hSQu8",
+    "original_language": "fr",
+    "original_title": "Un bon petit soldat"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Astérix - Le Royaume de Nubie",
+    "date": "2026-12-23",
     "time": "14h",
     "version": null,
-    "original_title": "Arco",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=aLascH50G9E",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=e4RrOe8IbI8"
+    "original_title": "Astérix - Le Royaume de Nubie"
   },
   {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Jean Valjean",
-    "date": "2025-12-26",
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Astérix - Le Royaume de Nubie",
+    "date": "2026-12-27",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=aLascH50G9E",
+    "original_language": "fr",
+    "original_title": "Astérix - Le Royaume de Nubie"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Astérix - Le Royaume de Nubie",
+    "date": "2026-12-28",
+    "time": "14h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=aLascH50G9E",
+    "original_language": "fr",
+    "original_title": "Astérix - Le Royaume de Nubie"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Billie à la croisée des mondes",
+    "date": "2026-12-23",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6GNIXIzfv94",
+    "original_language": "en",
+    "original_title": "Hexed"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Billie à la croisée des mondes",
+    "date": "2026-12-24",
+    "time": "10h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6GNIXIzfv94",
+    "original_language": "en",
+    "original_title": "Hexed"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2026-12-23",
     "time": "20h",
     "version": null,
-    "original_title": "Jean Valjean",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=X3SGsH2nFp8"
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2026-12-27",
+    "time": "15h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2026-12-29",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Paper Tiger",
+    "date": "2026-12-23",
+    "time": "17h30",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=IXWOWVBUfko",
+    "original_language": "en",
+    "original_title": "Paper Tiger"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Paper Tiger",
+    "date": "2026-12-27",
+    "time": "19h30",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=IXWOWVBUfko",
+    "original_language": "en",
+    "original_title": "Paper Tiger"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Astérix - Le Royaume de Nubie",
+    "date": "2026-12-27",
+    "time": "17h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=aLascH50G9E",
+    "original_language": "fr",
+    "original_title": "Astérix - Le Royaume de Nubie"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Astérix - Le Royaume de Nubie",
+    "date": "2026-12-28",
+    "time": "14h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=aLascH50G9E",
+    "original_language": "fr",
+    "original_title": "Astérix - Le Royaume de Nubie"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Billie à la croisée des mondes",
+    "date": "2026-12-23",
+    "time": "14h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6GNIXIzfv94",
+    "original_language": "en",
+    "original_title": "Hexed"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Billie à la croisée des mondes",
+    "date": "2026-12-24",
+    "time": "15h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6GNIXIzfv94",
+    "original_language": "en",
+    "original_title": "Hexed"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "The Baltimorons - Noël à Baltimore",
+    "date": "2026-12-24",
+    "time": "17h",
+    "version": "VOST",
+    "yt_trailer_url": null,
+    "original_language": "en",
+    "original_title": "The Baltimorons"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Gruffalo, de père en fils",
+    "date": "2026-12-23",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": null,
+    "original_language": "en",
+    "original_title": "Gruffalo, de père en fils"
   },
   {
     "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Jean Valjean",
-    "date": "2025-12-27",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2026-12-23",
+    "time": "20h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2026-12-26",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2026-12-28",
     "time": "18h",
     "version": null,
-    "original_title": "Jean Valjean",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
     "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=X3SGsH2nFp8"
+    "original_title": "Changer l'Eau des Fleurs"
   },
   {
     "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Jean Valjean",
-    "date": "2025-12-30",
+    "movie_title": "Paper Tiger",
+    "date": "2026-12-23",
+    "time": "18h",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=IXWOWVBUfko",
+    "original_language": "en",
+    "original_title": "Paper Tiger"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Paper Tiger",
+    "date": "2026-12-28",
+    "time": "20h30",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=IXWOWVBUfko",
+    "original_language": "en",
+    "original_title": "Paper Tiger"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Astérix - Le Royaume de Nubie",
+    "date": "2026-12-26",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=aLascH50G9E",
+    "original_language": "fr",
+    "original_title": "Astérix - Le Royaume de Nubie"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Astérix - Le Royaume de Nubie",
+    "date": "2026-12-28",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=aLascH50G9E",
+    "original_language": "fr",
+    "original_title": "Astérix - Le Royaume de Nubie"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Billie à la croisée des mondes",
+    "date": "2026-12-23",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6GNIXIzfv94",
+    "original_language": "en",
+    "original_title": "Hexed"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Billie à la croisée des mondes",
+    "date": "2026-12-29",
     "time": "14h15",
     "version": null,
-    "original_title": "Jean Valjean",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=X3SGsH2nFp8"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Vie privée",
-    "date": "2025-12-26",
-    "time": "18h",
-    "version": null,
-    "original_title": "Vie privée",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AYYmazQVIWg"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Vie privée",
-    "date": "2025-12-27",
-    "time": "20h",
-    "version": null,
-    "original_title": "Vie privée",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AYYmazQVIWg"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Vie privée",
-    "date": "2025-12-29",
-    "time": "20h",
-    "version": null,
-    "original_title": "Vie privée",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=AYYmazQVIWg"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Chasse gardée 2",
-    "date": "2025-12-29",
-    "time": "18h",
-    "version": null,
-    "original_title": "Chasse gardée 2",
-    "original_language": "fr",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=kHXjJ0VaOCA"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Panique à Noël",
-    "date": "2025-12-26",
-    "time": "16h30",
-    "version": "VF",
-    "original_title": "Hvis ingen går i fella",
-    "original_language": "no",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=hWyDcDSDa1A"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Panique à Noël",
-    "date": "2025-12-29",
-    "time": "16h30",
-    "version": "VF",
-    "original_title": "Hvis ingen går i fella",
-    "original_language": "no",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=hWyDcDSDa1A"
-  },
-  {
-    "cinema": "OUROUX-EN-MORVAN – Le Clap",
-    "movie_title": "Zootopie 2",
-    "date": "2025-12-28",
-    "time": "16h",
-    "version": "VF",
-    "original_title": "Zootopia 2",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6GNIXIzfv94",
     "original_language": "en",
-    "yt_trailer_url": "https://www.youtube.com/watch?v=k0RDS4asjGg"
+    "original_title": "Hexed"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Le Mystère Lucy Lost",
+    "date": "2026-12-23",
+    "time": "14h15",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=6s4q4BuJPyA",
+    "original_language": "fr",
+    "original_title": "Le Mystère Lucy Lost"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2026-12-30",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2027-01-02",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2027-01-04",
+    "time": "20h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2027-01-05",
+    "time": "17h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Demain je tombe amoureux",
+    "date": "2026-12-30",
+    "time": "20h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=730ijaYKF5k",
+    "original_language": "fr",
+    "original_title": "Demain, je tombe amoureux"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Demain je tombe amoureux",
+    "date": "2027-01-02",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=730ijaYKF5k",
+    "original_language": "fr",
+    "original_title": "Demain, je tombe amoureux"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Demain je tombe amoureux",
+    "date": "2027-01-05",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=730ijaYKF5k",
+    "original_language": "fr",
+    "original_title": "Demain, je tombe amoureux"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Astérix - Le Royaume de Nubie",
+    "date": "2026-12-30",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=aLascH50G9E",
+    "original_language": "fr",
+    "original_title": "Astérix - Le Royaume de Nubie"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Astérix - Le Royaume de Nubie",
+    "date": "2027-01-02",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=aLascH50G9E",
+    "original_language": "fr",
+    "original_title": "Astérix - Le Royaume de Nubie"
+  },
+  {
+    "cinema": "LUZY – Le Vox",
+    "movie_title": "Le Corset",
+    "date": "2027-01-01",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=hBG2AybVRXg",
+    "original_language": "fr",
+    "original_title": "Le Corset"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2026-12-30",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2027-01-02",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Demain je tombe amoureux",
+    "date": "2026-12-30",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=730ijaYKF5k",
+    "original_language": "fr",
+    "original_title": "Demain, je tombe amoureux"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Demain je tombe amoureux",
+    "date": "2027-01-03",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=730ijaYKF5k",
+    "original_language": "fr",
+    "original_title": "Demain, je tombe amoureux"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Astérix - Le Royaume de Nubie",
+    "date": "2026-12-30",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=aLascH50G9E",
+    "original_language": "fr",
+    "original_title": "Astérix - Le Royaume de Nubie"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Astérix - Le Royaume de Nubie",
+    "date": "2027-01-03",
+    "time": "14h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=aLascH50G9E",
+    "original_language": "fr",
+    "original_title": "Astérix - Le Royaume de Nubie"
+  },
+  {
+    "cinema": "SAINT-HONORÉ-LES-BAINS – Le Sélect",
+    "movie_title": "Marie-Antoinette",
+    "date": "2027-01-03",
+    "time": "18h",
+    "version": "VOST",
+    "yt_trailer_url": "https://www.youtube.com/watch?v=QuYwFRCjDak",
+    "original_language": "en",
+    "original_title": "Marie Antoinette"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2026-12-30",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2027-01-03",
+    "time": "17h45",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2027-01-04",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2027-01-05",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Demain je tombe amoureux",
+    "date": "2026-12-30",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=730ijaYKF5k",
+    "original_language": "fr",
+    "original_title": "Demain, je tombe amoureux"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Demain je tombe amoureux",
+    "date": "2027-01-03",
+    "time": "15h45",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=730ijaYKF5k",
+    "original_language": "fr",
+    "original_title": "Demain, je tombe amoureux"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Demain je tombe amoureux",
+    "date": "2027-01-04",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=730ijaYKF5k",
+    "original_language": "fr",
+    "original_title": "Demain, je tombe amoureux"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Astérix - Le Royaume de Nubie",
+    "date": "2026-12-30",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=aLascH50G9E",
+    "original_language": "fr",
+    "original_title": "Astérix - Le Royaume de Nubie"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Astérix - Le Royaume de Nubie",
+    "date": "2027-01-03",
+    "time": "14h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=aLascH50G9E",
+    "original_language": "fr",
+    "original_title": "Astérix - Le Royaume de Nubie"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Le Corset",
+    "date": "2026-12-30",
+    "time": "14h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=hBG2AybVRXg",
+    "original_language": "fr",
+    "original_title": "Le Corset"
+  },
+  {
+    "cinema": "CHÂTEAU-CHINON – L’Étoile",
+    "movie_title": "Le Corset",
+    "date": "2027-01-05",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=hBG2AybVRXg",
+    "original_language": "fr",
+    "original_title": "Le Corset"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2026-12-30",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2027-01-02",
+    "time": "17h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Changer l'eau des fleurs",
+    "date": "2027-01-04",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=NR7YRY_gQbQ",
+    "original_language": "fr",
+    "original_title": "Changer l'Eau des Fleurs"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Demain je tombe amoureux",
+    "date": "2027-01-02",
+    "time": "20h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=730ijaYKF5k",
+    "original_language": "fr",
+    "original_title": "Demain, je tombe amoureux"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Demain je tombe amoureux",
+    "date": "2027-01-05",
+    "time": "14h15",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=730ijaYKF5k",
+    "original_language": "fr",
+    "original_title": "Demain, je tombe amoureux"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Astérix - Le Royaume de Nubie",
+    "date": "2026-12-30",
+    "time": "16h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=aLascH50G9E",
+    "original_language": "fr",
+    "original_title": "Astérix - Le Royaume de Nubie"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Astérix - Le Royaume de Nubie",
+    "date": "2027-01-03",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=aLascH50G9E",
+    "original_language": "fr",
+    "original_title": "Astérix - Le Royaume de Nubie"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Un bon petit soldat",
+    "date": "2026-12-30",
+    "time": "18h",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=De3Am0hSQu8",
+    "original_language": "fr",
+    "original_title": "Un bon petit soldat"
+  },
+  {
+    "cinema": "OUROUX-EN-MORVAN – Le Clap",
+    "movie_title": "Un bon petit soldat",
+    "date": "2027-01-04",
+    "time": "20h30",
+    "version": null,
+    "yt_trailer_url": "https://www.youtube.com/watch?v=De3Am0hSQu8",
+    "original_language": "fr",
+    "original_title": "Un bon petit soldat"
   }
 ];

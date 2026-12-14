@@ -15,23 +15,18 @@ const DEFAULT_POSTER =
 // Global application state
 // ==================================================
 
+const movieUrl = title => `?film=${encodeURIComponent(title)}`;
+
 const state = {
-  mode: 'cinema',
-  movieFilters: new Set(),
+  film: null,
   versionFilters: {
     vf: true,
     vost: true,
     vof: true
   },
   cinemaFilters: new Set(),
-  showAllDates: false,
-  expandedCinemas: new Set(),
-  expandedMovies: new Set(),
-  hiddenMovies: new Set()
+  showAllDates: false
 };
-
-let allCinemas = [];
-let allMovies = [];
 
 // ==================================================
 // Utility helpers (pure functions)
@@ -50,21 +45,6 @@ const formatDateFR = (dateISO) => {
   const date = new Date(`${dateISO}T00:00:00`);
   return new Intl.DateTimeFormat('fr-FR', {
     weekday: 'long',
-    day: '2-digit',
-    month: 'long'
-  }).format(date);
-};
-
-const formatWeekdayFR = (dateISO) => {
-  const date = new Date(`${dateISO}T00:00:00`);
-  return new Intl.DateTimeFormat('fr-FR', {
-    weekday: 'long'
-  }).format(date);
-};
-
-const formatDateNoWeekdayFR = (dateISO) => {
-  const date = new Date(`${dateISO}T00:00:00`);
-  return new Intl.DateTimeFormat('fr-FR', {
     day: '2-digit',
     month: 'long'
   }).format(date);
@@ -101,8 +81,8 @@ const formatCinemaName = (name) => {
   if (!name) return '';
   const city = name.split('–')[0].trim();
   const lower = city.toLocaleLowerCase('fr');
-  let titled = lower.replace(/(^|[\\s-])([A-Za-zÀ-ÖØ-öø-ÿ])/g, (match, sep, chr) => `${sep}${chr.toLocaleUpperCase('fr')}`);
-  titled = titled.replace(/\\b(En|Les|La|Le|De|Du|Des)\\b/g, (match) => match.toLocaleLowerCase('fr'));
+  let titled = lower.replace(/(^|[\s-])([A-Za-zÀ-ÖØ-öø-ÿ])/g, (match, sep, chr) => `${sep}${chr.toLocaleUpperCase('fr')}`);
+  titled = titled.replace(/\b(En|Les|La|Le|De|Du|Des)\b/g, (match) => match.toLocaleLowerCase('fr'));
   return titled;
 };
 
@@ -119,16 +99,6 @@ const setPosterImage = (img, movieData) => {
     img.removeAttribute('srcset');
     img.removeAttribute('sizes');
   }
-};
-
-const attachTrailerClick = (img, movieData) => {
-  const trailerUrl = getValidatedTrailerUrl(movieData?.yt_trailer_url);
-  if (!trailerUrl) return;
-  img.classList.add('group__poster--clickable');
-  img.addEventListener('click', (event) => {
-    event.stopPropagation();
-    window.open(trailerUrl.href, '_blank', 'noopener');
-  });
 };
 
 const getTodayISO = () => {
@@ -195,8 +165,7 @@ const records = program.map((item) => ({
   dateISO: item.date,
   timeRaw: item.time,
   timeMinutes: parseTimeToMinutes(item.time),
-  movieKey: item.movie_title,
-  cinemaKey: item.cinema
+  movieKey: item.movie_title
 }));
 
 // ==================================================
@@ -204,17 +173,15 @@ const records = program.map((item) => ({
 // ==================================================
 
 const resultsEl = document.querySelector('#results');
-const movieFilterEl = document.querySelector('#movieFilter');
-const movieToggleAllEl = document.querySelector('#movieToggleAll');
+const browse = document.querySelector('#browseFilms');
+const search = document.querySelector('#filmSearch');
+const inGallery = () => new URLSearchParams(location.search).get('vue') === 'films';
+const allFilms = document.querySelector('#allFilms');
+const details = document.querySelector('#filmDetails');
 const vfFilterEl = document.querySelector('#vfFilter');
 const vostFilterEl = document.querySelector('#vostFilter');
 const vofFilterEl = document.querySelector('#vofFilter');
 const cinemaFiltersEl = document.querySelector('#cinemaFilters');
-const cinemaFilterWrapEl = document.querySelector('#cinemaFilterWrap');
-const versionDropdownButton = document.querySelector('#versionDropdownButton');
-const versionDropdownPanel = document.querySelector('#versionDropdownPanel');
-const cinemaDropdownButton = document.querySelector('#cinemaDropdownButton');
-const cinemaDropdownPanel = document.querySelector('#cinemaDropdownPanel');
 const lastUpdatedEl = document.querySelector('#lastUpdated');
 const showAllDatesEl = document.querySelector('#showAllDates');
 const filtersToggleEl = document.querySelector('#openFilters');
@@ -225,159 +192,78 @@ const filtersCloseEl = document.querySelector('#closeFilters');
 const activeFilterChipsEl = document.querySelector('#activeFilterChips');
 
 
-const buildMovieOptions = () => {
-  const todayISO = getTodayISO();
-  const prevAllMovies = allMovies;
-  const allSelectedBefore = prevAllMovies.length > 0 && state.movieFilters.size === prevAllMovies.length;
-  const movies = Array.from(
-    new Set(
-      records
-        .filter((item) => state.showAllDates || item.dateISO >= todayISO)
-        .map((item) => item.movie_title)
-    )
-  ).sort((a, b) => a.localeCompare(b, 'fr'));
-  allMovies = movies;
+const cinemaStorageKey = 'morvan.cinemas';
+const cinemas = [...new Set(records.map(item => item.cinema))]
+  .sort((a, b) => a.localeCompare(b, 'fr'));
 
-  if (movieFilterEl) {
-    movieFilterEl.innerHTML = '';
+const loadCinemas = () => {
+  try {
+    const saved = JSON.parse(localStorage.getItem(cinemaStorageKey));
+    if (Array.isArray(saved)) return new Set(cinemas.filter(name => saved.includes(name)));
+  } catch {
+    // Storage may be disabled or contain an obsolete preference.
   }
+  return new Set();
+};
 
-  const nextSelection = new Set();
-  if (allSelectedBefore) {
-    movies.forEach((movie) => nextSelection.add(movie));
-  } else {
-    movies.forEach((movie) => {
-      if (state.movieFilters.has(movie)) {
-        nextSelection.add(movie);
-      }
-    });
+const syncCinemas = () => {
+  for (const button of cinemaFiltersEl.children) {
+    const selected = button.value ? state.cinemaFilters.has(button.value) : !state.cinemaFilters.size;
+    button.setAttribute('aria-pressed', String(selected));
   }
-
-  state.movieFilters = nextSelection;
-
-  movies.forEach((movie) => {
-    const label = document.createElement('label');
-    label.className = 'checkbox';
-    const input = document.createElement('input');
-    input.type = 'checkbox';
-    input.value = movie;
-    input.checked = state.movieFilters.has(movie);
-    input.addEventListener('change', (event) => {
-      const value = event.target.value;
-      handleFilterChange((filters) => {
-        if (event.target.checked) {
-          filters.movieFilters.add(value);
-        } else {
-          filters.movieFilters.delete(value);
-        }
-      });
-      updateMovieToggleLabel(state);
-    });
-
-    const span = document.createElement('span');
-    span.textContent = movie;
-    label.append(input, span);
-    movieFilterEl.appendChild(label);
-  });
-
-  updateMovieToggleLabel(state);
 };
 
 const buildCinemaOptions = () => {
-  const cinemas = Array.from(
-    new Set(records.map((item) => item.cinema))
-  ).sort((a, b) => a.localeCompare(b, 'fr'));
-
-  allCinemas = cinemas;
-
-  cinemas.forEach((cinema) => {
-    const label = document.createElement('label');
-    label.className = 'checkbox';
-    const input = document.createElement('input');
-    input.type = 'checkbox';
-    input.value = cinema;
-    input.checked = true;
-    state.cinemaFilters.add(cinema);
-    input.addEventListener('change', (event) => {
-      const value = event.target.value;
-      handleFilterChange((filters) => {
-        if (event.target.checked) {
-          filters.cinemaFilters.add(value);
-        } else {
-          filters.cinemaFilters.delete(value);
-        }
-      });
+  // An empty selection means all venues, including any added next month.
+  for (const cinema of ['', ...cinemas]) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.value = cinema;
+    const city = cinema ? formatCinemaName(cinema) : 'Tous';
+    button.textContent = city.replace(/-en-Morvan$|-les-Bains$/, '');
+    button.setAttribute('aria-label', city);
+    button.title = city;
+    button.addEventListener('click', () => {
+      const selected = state.cinemaFilters;
+      if (!cinema) selected.clear();
+      else if (!selected.delete(cinema)) selected.add(cinema);
+      if (selected.size === cinemas.length) selected.clear();
+      try {
+        localStorage.setItem(cinemaStorageKey, JSON.stringify([...selected]));
+      } catch {
+        // Keep filtering for this visit even when persistence is unavailable.
+      }
+      syncCinemas();
+      refreshResults();
     });
-
-    const span = document.createElement('span');
-    span.textContent = formatCinemaName(cinema);
-    label.append(input, span);
-    cinemaFiltersEl.appendChild(label);
-  });
-};
-
-const updateVersionSummary = (filters = state) => {
-  if (!versionDropdownButton) return;
-  const versions = [
-    { key: 'vf', label: 'VF', checked: filters.versionFilters.vf },
-    { key: 'vost', label: 'VOST', checked: filters.versionFilters.vost },
-    { key: 'vof', label: 'VOF', checked: filters.versionFilters.vof }
-  ];
-  const active = versions.filter((item) => item.checked);
-  let text = 'Toutes les versions';
-  if (active.length === 0) {
-    text = 'Aucune version';
-  } else if (active.length < versions.length) {
-    text = active.map((item) => item.label).join(', ');
+    cinemaFiltersEl.appendChild(button);
   }
-  versionDropdownButton.textContent = text;
+  syncCinemas();
 };
 
-const updateCinemaSummary = (filters = state) => {
-  if (!cinemaDropdownButton) return;
-  const selected = Array.from(filters.cinemaFilters);
-  let text = 'Tous les cinémas';
-  if (selected.length === 0) {
-    text = 'Aucun cinéma';
-  } else if (selected.length < allCinemas.length) {
-    if (selected.length <= 2) {
-      text = selected.map((cinema) => formatCinemaName(cinema)).join(', ');
-    } else {
-      text = `${selected.length} cinémas`;
-    }
+const versionStorageKey = 'morvan.versions';
+const versionControls = { vf: vfFilterEl, vost: vostFilterEl, vof: vofFilterEl };
+
+const saveVersions = () => {
+  try {
+    localStorage.setItem(versionStorageKey, JSON.stringify(state.versionFilters));
+  } catch {
+    // Preferences still apply for this visit.
   }
-  cinemaDropdownButton.textContent = text;
-};
-
-const updateMovieToggleLabel = (filters = state) => {
-  if (!movieToggleAllEl) return;
-  const selectedCount = filters.movieFilters.size;
-  const allSelected = allMovies.length > 0 && selectedCount === allMovies.length;
-  movieToggleAllEl.textContent = allSelected ? 'Tout désélectionner' : 'Tout sélectionner';
 };
 
 const getDefaultFilters = () => ({
-  movieFilters: new Set(allMovies),
   showAllDates: false,
   versionFilters: { vf: true, vost: true, vof: true },
-  cinemaFilters: new Set(allCinemas)
 });
 
 const isDefaultVersions = (filters) =>
   filters.versionFilters.vf && filters.versionFilters.vost && filters.versionFilters.vof;
 
-const isDefaultCinemas = (filters) =>
-  allCinemas.length === 0 || filters.cinemaFilters.size === allCinemas.length;
-
-const isDefaultMovies = (filters) =>
-  allMovies.length === 0 || filters.movieFilters.size === allMovies.length;
-
 const countActiveFilters = (filters) => {
   let count = 0;
   if (filters.showAllDates) count += 1;
-  if (!isDefaultMovies(filters)) count += 1;
   if (!isDefaultVersions(filters)) count += 1;
-  if (!isDefaultCinemas(filters)) count += 1;
   return count;
 };
 
@@ -386,30 +272,12 @@ const buildActiveFilterChips = (filters) => {
   if (filters.showAllDates) {
     chips.push({ key: 'dates', label: 'Dates passées incluses' });
   }
-  if (!isDefaultMovies(filters)) {
-    const selected = Array.from(filters.movieFilters);
-    let label = '';
-    if (selected.length <= 2) {
-      label = `Film: ${selected.join(', ')}`;
-    } else {
-      label = `Films: ${selected.length}`;
-    }
-    chips.push({ key: 'movie', label });
-  }
   if (!isDefaultVersions(filters)) {
-    const active = [];
-    if (filters.versionFilters.vf) active.push('VF');
-    if (filters.versionFilters.vost) active.push('VOST');
-    if (filters.versionFilters.vof) active.push('VOF');
-    chips.push({ key: 'version', label: `Version: ${active.length ? active.join(', ') : 'Aucune'}` });
-  }
-  if (!isDefaultCinemas(filters)) {
-    const selected = Array.from(filters.cinemaFilters);
-    if (selected.length <= 2) {
-      chips.push({ key: 'cinema', label: `Cinéma: ${selected.map(formatCinemaName).join(', ')}` });
-    } else {
-      chips.push({ key: 'cinema', label: `Cinémas: ${selected.length}` });
-    }
+    const hidden = [];
+    if (!filters.versionFilters.vf) hidden.push('doublage');
+    if (!filters.versionFilters.vost) hidden.push('sous-titres');
+    if (!filters.versionFilters.vof) hidden.push('français d’origine');
+    chips.push({ key: 'version', label: 'Sans ' + hidden.join(' ni ') });
   }
   return chips;
 };
@@ -442,7 +310,8 @@ const updateActiveFilterUI = () => {
     const remove = document.createElement('button');
     remove.type = 'button';
     remove.className = 'filter-chip__remove';
-    remove.setAttribute('aria-label', `Supprimer le filtre ${chip.label}`);
+    remove.title = `Effacer le filtre « ${chip.label} »`;
+    remove.setAttribute('aria-label', remove.title);
     remove.textContent = '×';
     remove.addEventListener('click', () => clearFilter(chip.key));
 
@@ -457,19 +326,6 @@ const syncControlsFromFilters = (filters) => {
   if (vostFilterEl) vostFilterEl.checked = filters.versionFilters.vost;
   if (vofFilterEl) vofFilterEl.checked = filters.versionFilters.vof;
 
-  const movieInputs = movieFilterEl ? Array.from(movieFilterEl.querySelectorAll('input[type="checkbox"]')) : [];
-  movieInputs.forEach((input) => {
-    input.checked = filters.movieFilters.has(input.value);
-  });
-
-  const cinemaInputs = cinemaFiltersEl ? Array.from(cinemaFiltersEl.querySelectorAll('input[type=\"checkbox\"]')) : [];
-  cinemaInputs.forEach((input) => {
-    input.checked = filters.cinemaFilters.has(input.value);
-  });
-
-  updateVersionSummary(filters);
-  updateCinemaSummary(filters);
-  updateMovieToggleLabel(filters);
 };
 
 const openFiltersSheet = (focusKey) => {
@@ -485,9 +341,7 @@ const openFiltersSheet = (focusKey) => {
   if (focusKey) {
     const focusMap = {
       dates: 'showAllDates',
-      movie: 'movieToggleAll',
-      version: 'versionDropdownButton',
-      cinema: 'cinemaDropdownButton'
+      version: 'vfFilter',
     };
     const targetId = focusMap[focusKey];
     if (targetId) {
@@ -513,29 +367,15 @@ const closeFiltersSheet = () => {
 const clearFilter = (key) => {
   const defaults = getDefaultFilters();
   if (key === 'dates') state.showAllDates = defaults.showAllDates;
-  if (key === 'movie') state.movieFilters = new Set(defaults.movieFilters);
-  if (key === 'version') state.versionFilters = { ...defaults.versionFilters };
-  if (key === 'cinema') state.cinemaFilters = new Set(defaults.cinemaFilters);
+  if (key === 'version') {
+    state.versionFilters = defaults.versionFilters;
+    saveVersions();
+  }
 
   syncControlsFromFilters(state);
   updateActiveFilterUI();
   render();
 };
-
-const handleFilterChange = (updateFn) => {
-  const target = state;
-  updateFn(target);
-  updateVersionSummary(target);
-  updateCinemaSummary(target);
-  updateActiveFilterUI();
-  render();
-};
-
-const sortItemsChronologically = (items) =>
-  [...items].sort((a, b) => {
-    if (a.timeMinutes !== b.timeMinutes) return a.timeMinutes - b.timeMinutes;
-    return a.movie_title.localeCompare(b.movie_title, 'fr');
-  });
 
 const buildFilteredList = () => {
   const todayISO = getTodayISO();
@@ -544,14 +384,9 @@ const buildFilteredList = () => {
       if (!state.showAllDates && item.dateISO < todayISO) {
         return false;
       }
-      if (state.movieFilters.size && state.movieFilters.size < allMovies.length) {
-        if (!state.movieFilters.has(item.movie_title)) {
-          return false;
-        }
-      }
       const version = (item.version || '').toUpperCase();
       const originalLanguage = (item.original_language || '').toLowerCase();
-      const isVOF = !version && originalLanguage === 'fr';
+      const isVOF = version === 'VOF' || (!version && originalLanguage === 'fr');
       if (version === 'VOST' && !state.versionFilters.vost) {
         return false;
       }
@@ -559,9 +394,6 @@ const buildFilteredList = () => {
         return false;
       }
       if (isVOF && !state.versionFilters.vof) {
-        return false;
-      }
-      if (state.hiddenMovies.has(item.movie_title)) {
         return false;
       }
       if (state.cinemaFilters.size && !state.cinemaFilters.has(item.cinema)) {
@@ -579,259 +411,39 @@ const buildFilteredList = () => {
 // Rendering (DOM creation & updates)
 // ==================================================
 
-const buildShowtimeRow = (item, options = {}) => {
+const buildShowtimeRow = (item) => {
   const row = document.createElement('div');
   row.className = 'showtime';
-
-  const cells = [];
-
   const time = document.createElement('div');
   time.className = 'showtime__time';
   time.textContent = item.timeRaw;
-  cells.push(time);
+  row.appendChild(time);
 
-  if (!options.omitCinema) {
+  const label = document.createElement('div');
+  label.className = 'showtime__title';
+  if (!state.film) {
+    const link = document.createElement('a');
+    link.className = 'showtime__movie-link';
+    link.href = movieUrl(item.movie_title);
+    link.textContent = item.movie_title;
+    label.appendChild(link);
+  } else {
+    label.textContent = formatCinemaName(item.cinema);
+  }
+  if (item.version) {
+    const version = document.createElement('span');
+    version.className = 'showtime__version-inline';
+    version.textContent = item.version;
+    label.appendChild(version);
+  }
+  row.appendChild(label);
+  if (!state.film && state.cinemaFilters.size !== 1) {
     const cinema = document.createElement('div');
+    cinema.className = 'showtime__cinema';
     cinema.textContent = formatCinemaName(item.cinema);
-    cells.push(cinema);
+    row.appendChild(cinema);
   }
-
-  if (!options.omitMovie) {
-    const movie = document.createElement('div');
-    movie.className = 'showtime__title';
-    if (item.version) {
-      const link = document.createElement('a');
-      link.className = 'showtime__movie-link';
-      link.href = `movie.html?title=${encodeURIComponent(item.movie_title)}`;
-      link.textContent = item.movie_title;
-      const version = document.createElement('span');
-      version.className = 'showtime__version-inline';
-      version.textContent = item.version;
-      movie.append(link, document.createTextNode(' '), version);
-    } else {
-      const link = document.createElement('a');
-      link.className = 'showtime__movie-link';
-      link.href = `movie.html?title=${encodeURIComponent(item.movie_title)}`;
-      link.textContent = item.movie_title;
-      movie.appendChild(link);
-    }
-    cells.push(movie);
-  }
-
-  if (options.showWeekday) {
-    const weekday = document.createElement('div');
-    weekday.textContent = formatWeekdayFR(item.dateISO);
-    cells.push(weekday);
-  }
-
-  if (!options.omitDate) {
-    const date = document.createElement('div');
-    date.textContent = options.showWeekday ? formatDateNoWeekdayFR(item.dateISO) : formatDateFR(item.dateISO);
-    cells.push(date);
-  }
-
-  row.append(...cells);
   return row;
-};
-
-const renderGroups = (groups, options = {}) => {
-  resultsEl.innerHTML = '';
-
-  if (groups.length === 0) {
-    const empty = document.createElement('div');
-    empty.className = 'empty';
-    empty.textContent = 'Aucune séance ne correspond à votre recherche.';
-    resultsEl.appendChild(empty);
-    return;
-  }
-
-  groups.forEach(({ title, items, meta, showCopy }) => {
-    const container = document.createElement('article');
-    container.className = 'group';
-    if (options.collapsibleKey) {
-      container.dataset.collapsible = options.collapsibleKey;
-      container.dataset.groupKey = title;
-    }
-
-    const header = document.createElement('div');
-    header.className = 'group__header';
-    if (options.collapsibleKey) {
-      header.setAttribute('role', 'button');
-      header.setAttribute('tabindex', '0');
-      const isExpanded = options.isExpanded ? options.isExpanded(title) : false;
-      header.setAttribute('aria-expanded', String(isExpanded));
-      container.classList.toggle('is-collapsed', !isExpanded);
-    }
-
-    const content = document.createElement('div');
-    content.className = 'group__content';
-
-    const titleEl = document.createElement('h2');
-    titleEl.className = 'group__title';
-    const titleLink = document.createElement('a');
-    titleLink.className = 'group__title-link';
-    titleLink.href = `movie.html?title=${encodeURIComponent(title)}`;
-    titleLink.textContent = title;
-    titleEl.appendChild(titleLink);
-    content.appendChild(titleEl);
-
-    let media = null;
-    if (options.collapsibleKey === 'film') {
-      container.dataset.layout = 'film';
-      const movieData = moviesByTitle.get(normalize(title));
-      if (movieData) {
-        media = document.createElement('div');
-        media.className = 'group__media';
-        const img = document.createElement('img');
-        img.className = 'group__poster';
-        img.alt = movieData?.movie_title ? `Affiche de ${movieData.movie_title}` : 'Affiche du film';
-        setPosterImage(img, movieData);
-        attachTrailerClick(img, movieData);
-        media.appendChild(img);
-      }
-      if (movieData) {
-        if (movieData.blurb) {
-          const blurb = document.createElement('p');
-          blurb.className = 'group__film-blurb';
-          blurb.textContent = decodeEntities(movieData.blurb);
-          content.appendChild(blurb);
-        }
-
-        const meta = document.createElement('p');
-        meta.className = 'group__film-meta';
-        const metaParts = [];
-        if (movieData.director) metaParts.push(decodeEntities(movieData.director));
-        if (movieData.cast) metaParts.push(`Avec ${decodeEntities(movieData.cast)}`);
-        if (movieData.release_date) {
-          const year = String(movieData.release_date).slice(0, 4);
-          if (year) metaParts.push(year);
-        }
-        meta.textContent = metaParts.join(' · ');
-        if (meta.textContent) {
-          content.appendChild(meta);
-        }
-      }
-    }
-
-    const metaEl = document.createElement('div');
-    metaEl.className = 'group__meta';
-    metaEl.textContent = meta;
-
-    if (options.collapsibleKey === 'film') {
-      if (metaEl.textContent) {
-        content.appendChild(metaEl);
-      }
-
-      const headRow = document.createElement('div');
-      headRow.className = 'group__head-row';
-      headRow.append(content);
-      if (media) headRow.append(media);
-
-      const metaRow = document.createElement('div');
-      metaRow.className = 'group__head-meta';
-      metaRow.textContent = metaEl.textContent;
-      if (metaRow.textContent) {
-        header.append(headRow, metaRow);
-      } else {
-        header.append(headRow);
-      }
-    } else {
-      header.append(content, metaEl);
-    }
-
-    const body = document.createElement('div');
-    body.className = 'group__body';
-    if (options.collapsibleKey) {
-      const isExpanded = options.isExpanded ? options.isExpanded(title) : false;
-      body.hidden = !isExpanded;
-    }
-
-    const list = document.createElement('div');
-    list.className = 'showtimes';
-    items.forEach((item) => list.appendChild(buildShowtimeRow(item, options)));
-    body.appendChild(list);
-
-    container.append(header, body);
-    resultsEl.appendChild(container);
-  });
-};
-
-const renderCinemaGroups = (groups) => {
-  resultsEl.innerHTML = '';
-
-  if (groups.length === 0) {
-    const empty = document.createElement('div');
-    empty.className = 'empty';
-    empty.textContent = 'Aucune séance ne correspond à votre recherche.';
-    resultsEl.appendChild(empty);
-    return;
-  }
-
-  groups.forEach(({ title, items, meta }) => {
-    const container = document.createElement('article');
-    container.className = 'group';
-    container.dataset.collapsible = 'cinema';
-    container.dataset.cinemaKey = title;
-
-    const header = document.createElement('div');
-    header.className = 'group__header';
-    header.setAttribute('role', 'button');
-    header.setAttribute('tabindex', '0');
-    const isExpanded = state.expandedCinemas.has(title);
-    header.setAttribute('aria-expanded', String(isExpanded));
-
-    const titleEl = document.createElement('h2');
-    titleEl.className = 'group__title';
-    titleEl.textContent = title;
-
-    const metaEl = document.createElement('div');
-    metaEl.className = 'group__meta';
-    metaEl.textContent = meta;
-
-    header.append(titleEl, metaEl);
-    container.appendChild(header);
-
-    const body = document.createElement('div');
-    body.className = 'group__body';
-    body.hidden = !isExpanded;
-    container.classList.toggle('is-collapsed', !isExpanded);
-
-    const byDate = Array.from(groupBy(items, (item) => item.dateISO))
-      .map(([dateISO, dateItems]) => ({
-        dateISO,
-        items: dateItems
-      }))
-      .sort((a, b) => a.dateISO.localeCompare(b.dateISO));
-
-    const MAX_DATES_PREVIEW = 3;
-    const hiddenSections = [];
-
-    byDate.forEach(({ dateISO, items: dateItems }, index) => {
-      const section = document.createElement('div');
-      section.className = 'group__section';
-
-      const sectionHeader = document.createElement('div');
-      sectionHeader.className = 'group__section-header';
-
-      const sectionTitle = document.createElement('h3');
-      sectionTitle.className = 'group__section-title';
-      sectionTitle.textContent = formatDateFR(dateISO);
-
-      sectionHeader.append(sectionTitle);
-      section.appendChild(sectionHeader);
-
-      const list = document.createElement('div');
-      list.className = 'showtimes';
-      dateItems.forEach((item) =>
-        list.appendChild(buildShowtimeRow(item, { omitCinema: true, omitDate: true }))
-      );
-      section.appendChild(list);
-      body.appendChild(section);
-    });
-
-    container.appendChild(body);
-    resultsEl.appendChild(container);
-  });
 };
 
 const renderDateGroups = (groups) => {
@@ -845,7 +457,7 @@ const renderDateGroups = (groups) => {
     return;
   }
 
-  groups.forEach(({ title, items, meta }) => {
+  groups.forEach(({ title, items }) => {
     const container = document.createElement('article');
     container.className = 'group';
 
@@ -856,379 +468,79 @@ const renderDateGroups = (groups) => {
     titleEl.className = 'group__title';
     titleEl.textContent = title;
 
-    const metaEl = document.createElement('div');
-    metaEl.className = 'group__meta';
-    metaEl.textContent = meta;
-
-    header.append(titleEl, metaEl);
+    header.appendChild(titleEl);
     container.appendChild(header);
 
-    const byCinema = Array.from(groupBy(items, (item) => item.cinemaKey))
-      .map(([key, cinemaItems]) => ({
-        cinema: formatCinemaName(cinemaItems[0]?.cinema ?? key),
-        items: sortItemsChronologically(cinemaItems)
-      }))
-      .sort((a, b) => a.cinema.localeCompare(b.cinema, 'fr'));
-
-    byCinema.forEach(({ cinema, items: cinemaItems }) => {
-      const section = document.createElement('div');
-      section.className = 'group__section';
-
-      const sectionHeader = document.createElement('div');
-      sectionHeader.className = 'group__section-header';
-
-      const sectionTitle = document.createElement('h3');
-      sectionTitle.className = 'group__section-title';
-      sectionTitle.textContent = formatCinemaName(cinema);
-
-      sectionHeader.append(sectionTitle);
-      section.appendChild(sectionHeader);
-
-      const list = document.createElement('div');
-      list.className = 'showtimes';
-      cinemaItems.forEach((item) =>
-        list.appendChild(buildShowtimeRow(item, { omitCinema: true, omitDate: true }))
-      );
-      section.appendChild(list);
-      container.appendChild(section);
-    });
+    const list = document.createElement('div');
+    list.className = 'showtimes day-schedule';
+    items.forEach(item => list.appendChild(buildShowtimeRow(item)));
+    container.appendChild(list);
 
     resultsEl.appendChild(container);
   });
 };
 
-const renderFilmGroups = (groups) => {
-  resultsEl.innerHTML = '';
-
-  if (groups.length === 0) {
+const renderGallery = () => {
+  const query = normalize(search.value);
+  const titles = [...new Set(buildFilteredList().map(item => item.movie_title))]
+    .filter(title => normalize(title).includes(query))
+    .sort((a, b) => a.localeCompare(b, 'fr'));
+  resultsEl.replaceChildren();
+  for (const title of titles) {
+    const link = document.createElement('a');
+    link.className = 'poster-link';
+    link.href = movieUrl(title);
+    const poster = new Image();
+    poster.alt = '';
+    poster.loading = 'lazy';
+    poster.onerror = () => {
+      poster.onerror = null;
+      poster.removeAttribute('srcset');
+      poster.src = DEFAULT_POSTER;
+    };
+    setPosterImage(poster, moviesByTitle.get(normalize(title)));
+    link.append(poster, title);
+    resultsEl.appendChild(link);
+  }
+  if (!titles.length) {
     const empty = document.createElement('div');
     empty.className = 'empty';
-    empty.textContent = 'Aucune séance ne correspond à votre recherche.';
+    empty.textContent = 'Aucun film trouvé. Vérifiez votre recherche et vos filtres.';
     resultsEl.appendChild(empty);
-    return;
   }
-
-  groups.forEach(({ title, items, meta }) => {
-    const container = document.createElement('article');
-    container.className = 'group';
-    container.dataset.layout = 'film';
-
-    const header = document.createElement('div');
-    header.className = 'group__header';
-
-    const content = document.createElement('div');
-    content.className = 'group__content';
-
-    const titleEl = document.createElement('h2');
-    titleEl.className = 'group__title';
-    const titleLink = document.createElement('a');
-    titleLink.className = 'group__title-link';
-    titleLink.href = `movie.html?title=${encodeURIComponent(title)}`;
-    titleLink.textContent = title;
-    titleEl.appendChild(titleLink);
-    content.appendChild(titleEl);
-
-    const movieData = moviesByTitle.get(normalize(title));
-    if (movieData?.blurb) {
-      const blurb = document.createElement('p');
-      blurb.className = 'group__film-blurb';
-      blurb.textContent = decodeEntities(movieData.blurb);
-      content.appendChild(blurb);
-    }
-    if (movieData) {
-      const metaLine = document.createElement('p');
-      metaLine.className = 'group__film-meta';
-      const metaParts = [];
-      if (movieData.director) metaParts.push(decodeEntities(movieData.director));
-      if (movieData.cast) metaParts.push(`Avec ${decodeEntities(movieData.cast)}`);
-      if (movieData.release_date) {
-        const year = String(movieData.release_date).slice(0, 4);
-        if (year) metaParts.push(year);
-      }
-      metaLine.textContent = metaParts.join(' · ');
-      if (metaLine.textContent) content.appendChild(metaLine);
-    }
-
-    const media = document.createElement('div');
-    media.className = 'group__media';
-    const img = document.createElement('img');
-    img.className = 'group__poster';
-    img.alt = movieData?.movie_title ? `Affiche de ${movieData.movie_title}` : 'Affiche du film';
-    setPosterImage(img, movieData);
-    attachTrailerClick(img, movieData);
-    media.appendChild(img);
-
-    const hideBtn = document.createElement('button');
-    hideBtn.className = 'group__hide';
-    hideBtn.type = 'button';
-    hideBtn.setAttribute('aria-label', `Masquer ${title}`);
-    hideBtn.textContent = '×';
-    hideBtn.addEventListener('click', (event) => {
-      event.stopPropagation();
-      state.hiddenMovies.add(title);
-      container.remove();
-    });
-
-    const hideWrap = document.createElement('div');
-    hideWrap.className = 'group__hide-wrap';
-    hideWrap.appendChild(hideBtn);
-
-    const headRow = document.createElement('div');
-    headRow.className = 'group__head-row';
-    headRow.append(hideWrap, content, media);
-
-    header.append(headRow);
-
-    container.appendChild(header);
-
-    let touchStartX = null;
-    let touchStartY = null;
-    container.addEventListener('touchstart', (event) => {
-      if (event.target.closest('a, button')) return;
-      const touch = event.touches[0];
-      touchStartX = touch.clientX;
-      touchStartY = touch.clientY;
-    }, { passive: true });
-
-    container.addEventListener('touchend', (event) => {
-      if (touchStartX === null || touchStartY === null) return;
-      const touch = event.changedTouches[0];
-      const deltaX = touch.clientX - touchStartX;
-      const deltaY = touch.clientY - touchStartY;
-      touchStartX = null;
-      touchStartY = null;
-      if (Math.abs(deltaY) > 60) return;
-      if (deltaX < -80) {
-        state.hiddenMovies.add(title);
-        container.remove();
-      }
-    });
-
-    const byDate = Array.from(groupBy(items, (item) => item.dateISO))
-      .map(([dateISO, dateItems]) => ({
-        dateISO,
-        items: sortItemsChronologically(dateItems)
-      }))
-      .sort((a, b) => a.dateISO.localeCompare(b.dateISO));
-
-    const MAX_DATES_PREVIEW = 3;
-    const hiddenSections = [];
-
-    byDate.forEach(({ dateISO, items: dateItems }, index) => {
-      const section = document.createElement('div');
-      section.className = 'group__section';
-
-      const sectionHeader = document.createElement('div');
-      sectionHeader.className = 'group__section-header';
-
-      const sectionTitle = document.createElement('h3');
-      sectionTitle.className = 'group__section-title';
-      sectionTitle.textContent = formatDateFR(dateISO);
-
-      sectionHeader.append(sectionTitle);
-      section.appendChild(sectionHeader);
-
-      const list = document.createElement('div');
-      list.className = 'showtimes';
-      dateItems.forEach((item) =>
-        list.appendChild(buildShowtimeRow(item, { omitMovie: true, omitDate: true, omitCinema: false }))
-      );
-      section.appendChild(list);
-      if (index >= MAX_DATES_PREVIEW) {
-        section.hidden = true;
-        hiddenSections.push(section);
-      }
-      content.appendChild(section);
-    });
-
-    if (hiddenSections.length) {
-      const toggle = document.createElement('button');
-      toggle.className = 'show-more';
-      toggle.type = 'button';
-      toggle.textContent = 'Voir plus';
-      toggle.dataset.expanded = 'false';
-      toggle.addEventListener('click', () => {
-        const expanded = toggle.dataset.expanded === 'true';
-        if (expanded) {
-          hiddenSections.forEach((section) => {
-            section.hidden = true;
-          });
-          toggle.textContent = 'Voir plus';
-          toggle.dataset.expanded = 'false';
-        } else {
-          hiddenSections.forEach((section) => {
-            section.hidden = false;
-          });
-          toggle.textContent = 'Voir moins';
-          toggle.dataset.expanded = 'true';
-        }
-      });
-      content.appendChild(toggle);
-    }
-
-    resultsEl.appendChild(container);
-  });
 };
 
 const render = () => {
-  const filtered = buildFilteredList();
-
-  if (state.mode === 'cinema') {
-    const groups = Array.from(
-      groupBy(filtered, (item) => item.cinemaKey)
-    )
-      .map(([key, items]) => {
-        const cinema = formatCinemaName(items[0]?.cinema ?? key);
-        return {
-          title: cinema,
-          items,
-          meta: `${items.length} séance${items.length > 1 ? 's' : ''}`,
-          showCopy: false
-        };
-      })
-      .sort((a, b) => a.title.localeCompare(b.title, 'fr'));
-
-    renderCinemaGroups(groups);
-    initCinemaCollapsibles();
-    return;
+  const gallery = !state.film && inGallery();
+  browse.hidden = Boolean(state.film);
+  browse.textContent = gallery ? '← Séances' : 'Tous les films';
+  allFilms.textContent = history.state?.fromGallery ? '← Tous les films' : '← Séances';
+  search.hidden = !gallery;
+  resultsEl.classList.toggle('poster-grid', gallery);
+  resultsEl.setAttribute('aria-label', gallery ? 'Films à l’affiche' : 'Séances');
+  allFilms.hidden = details.hidden = !state.film;
+  if (gallery) return renderGallery();
+  if (state.film) {
+    const film = moviesByTitle.get(normalize(state.film)) || {};
+    const poster = document.querySelector('#filmPoster');
+    setPosterImage(poster, film);
+    poster.alt = `Affiche de ${state.film}`;
+    poster.hidden = !(film.poster_url || film.backdrop_url);
+    poster.onerror = () => { poster.hidden = true; };
+    document.querySelector('#filmTitle').textContent = state.film;
+    document.querySelector('#filmMeta').textContent = [
+      film.release_date?.slice(0, 4), film.duration, film.genre,
+      film.director && `De ${film.director}`, film.cast && `Avec ${film.cast}`
+    ].filter(Boolean).map(decodeEntities).join(' · ');
+    document.querySelector('#filmSynopsis').textContent = decodeEntities(film.blurb);
+    const trailer = document.querySelector('#filmTrailer');
+    const url = getValidatedTrailerUrl(film.yt_trailer_url);
+    trailer.hidden = !url;
+    if (url) trailer.href = url.href;
   }
-
-  if (state.mode === 'date') {
-    const groups = Array.from(
-      groupBy(filtered, (item) => item.dateISO)
-    )
-      .map(([dateISO, items]) => ({
-        title: formatDateFR(dateISO),
-        items,
-        meta: `${items.length} séance${items.length > 1 ? 's' : ''}`,
-        showCopy: false
-      }))
-      .sort((a, b) => {
-        const dateA = a.items[0]?.dateISO ?? '';
-        const dateB = a.items[0]?.dateISO ?? '';
-        return dateA.localeCompare(dateB);
-      });
-
-    renderDateGroups(groups);
-    return;
-  }
-
-  const groups = Array.from(
-    groupBy(filtered, (item) => item.movieKey)
-  )
-    .map(([key, items]) => {
-      const movie = items[0]?.movie_title ?? key;
-      return {
-        title: movie,
-        items,
-        meta: `${items.length} séance${items.length > 1 ? 's' : ''}`,
-        showCopy: false
-      };
-    })
-    .sort((a, b) => a.title.localeCompare(b.title, 'fr'));
-
-  renderFilmGroups(groups);
-};
-
-// ==================================================
-// Event handlers & wiring
-// ==================================================
-
-const closeDropdowns = () => {
-  document.querySelectorAll('.dropdown.is-open').forEach((dropdown) => {
-    dropdown.classList.remove('is-open');
-    const button = dropdown.querySelector('.dropdown__button');
-    if (button) button.setAttribute('aria-expanded', 'false');
-  });
-};
-
-const toggleDropdown = (button, panel) => {
-  const dropdown = button?.closest('.dropdown');
-  if (!dropdown) return;
-  const isOpen = dropdown.classList.contains('is-open');
-  closeDropdowns();
-  dropdown.classList.toggle('is-open', !isOpen);
-  button.setAttribute('aria-expanded', String(!isOpen));
-  if (!isOpen) {
-    panel?.querySelector('input')?.focus();
-  }
-};
-
-const initCinemaCollapsibles = () => {
-  const headers = Array.from(document.querySelectorAll('.group[data-collapsible="cinema"] .group__header'));
-  headers.forEach((header) => {
-    const container = header.closest('.group');
-    const body = container ? container.querySelector('.group__body') : null;
-    if (!container || !body) return;
-
-    const toggle = () => {
-      const expanded = header.getAttribute('aria-expanded') === 'true';
-      const nextExpanded = !expanded;
-      header.setAttribute('aria-expanded', String(nextExpanded));
-      body.hidden = !nextExpanded;
-      container.classList.toggle('is-collapsed', !nextExpanded);
-      const cinemaKey = container.dataset.cinemaKey;
-      if (cinemaKey) {
-        if (nextExpanded) {
-          state.expandedCinemas.add(cinemaKey);
-        } else {
-          state.expandedCinemas.delete(cinemaKey);
-        }
-      }
-    };
-
-    header.addEventListener('click', toggle);
-    header.addEventListener('keydown', (event) => {
-      if (event.key !== 'Enter' && event.key !== ' ') return;
-      event.preventDefault();
-      toggle();
-    });
-
-    const expanded = header.getAttribute('aria-expanded') === 'true';
-    body.hidden = !expanded;
-    container.classList.toggle('is-collapsed', !expanded);
-  });
-};
-
-const initFilmCollapsibles = () => {
-  const headers = Array.from(document.querySelectorAll('.group[data-collapsible="film"] .group__header'));
-  headers.forEach((header) => {
-    const container = header.closest('.group');
-    const body = container ? container.querySelector('.group__body') : null;
-    if (!container || !body) return;
-
-    const toggle = () => {
-      const expanded = header.getAttribute('aria-expanded') === 'true';
-      const nextExpanded = !expanded;
-      header.setAttribute('aria-expanded', String(nextExpanded));
-      body.hidden = !nextExpanded;
-      container.classList.toggle('is-collapsed', !nextExpanded);
-      const groupKey = container.dataset.groupKey;
-      if (groupKey) {
-        if (nextExpanded) {
-          state.expandedMovies.add(groupKey);
-        } else {
-          state.expandedMovies.delete(groupKey);
-        }
-      }
-    };
-
-    header.addEventListener('click', toggle);
-    header.addEventListener('keydown', (event) => {
-      if (event.key !== 'Enter' && event.key !== ' ') return;
-      event.preventDefault();
-      toggle();
-    });
-
-    const expanded = header.getAttribute('aria-expanded') === 'true';
-    body.hidden = !expanded;
-    container.classList.toggle('is-collapsed', !expanded);
-  });
-};
-
-const updateCinemaFilterVisibility = () => {
-  const hidden = state.mode === 'cinema';
-  cinemaFilterWrapEl.style.display = hidden ? 'none' : 'flex';
+  const items = buildFilteredList().filter(item => !state.film || item.movie_title === state.film);
+  renderDateGroups(Array.from(groupBy(items, item => item.dateISO),
+    ([day, screenings]) => ({ title: formatDateFR(day), items: screenings })));
 };
 
 const renderLastUpdated = () => {
@@ -1250,100 +562,124 @@ const renderLastUpdated = () => {
   lastUpdatedEl.textContent = `Dernière mise à jour : ${formatted}`;
 };
 
-const initTabs = () => {
-  const buttons = Array.from(document.querySelectorAll('.segment__btn'));
+const toolbar = browse.closest('.controls-panel');
+const scrollPosition = () => Math.max(0, Math.min(window.scrollY,
+  document.documentElement.scrollHeight - window.innerHeight));
+const toolbarOrigin = document.querySelector('#toolbarOrigin');
+let previousY = scrollPosition();
+let hiddenHeight = 0;
 
-  const setActive = (button, options = {}) => {
-    buttons.forEach((btn) => {
-      const isActive = btn === button;
-      btn.setAttribute('aria-selected', String(isActive));
-    });
-    state.mode = button.dataset.mode;
-    updateCinemaFilterVisibility();
-    if (!options.silent) render();
-  };
-
-  buttons.forEach((button, index) => {
-    button.addEventListener('click', () => setActive(button));
-    button.addEventListener('keydown', (event) => {
-      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
-      event.preventDefault();
-      const dir = event.key === 'ArrowRight' ? 1 : -1;
-      const nextIndex = (index + dir + buttons.length) % buttons.length;
-      buttons[nextIndex].focus();
-      setActive(buttons[nextIndex]);
-    });
-  });
-
-  const initial = buttons.find((btn) => btn.getAttribute('aria-selected') === 'true') || buttons[0];
-  if (initial) {
-    setActive(initial, { silent: true });
-  }
+const revealToolbar = () => {
+  hiddenHeight = 0;
+  toolbar.style.top = '0px';
+  previousY = scrollPosition();
 };
+
+toolbar.addEventListener('focusin', revealToolbar);
+window.addEventListener('scroll', () => {
+  const y = scrollPosition();
+  if (y === 0 || filtersSheetEl.classList.contains('is-open')) {
+    revealToolbar();
+    return;
+  }
+
+  // Sticky positioning handles normal page movement until the bar reaches the top.
+  // Limit the inset to the distance past that point, even on a large scroll.
+  const pastOrigin = Math.max(0, -toolbarOrigin.getBoundingClientRect().top);
+  const limit = Math.min(pastOrigin, toolbar.offsetHeight + 18);
+  const next = Math.min(limit, Math.max(0, hiddenHeight + (y - previousY)));
+  previousY = y;
+  if (next === hiddenHeight) return;
+  hiddenHeight = next;
+  toolbar.style.top = `-${hiddenHeight}px`;
+}, { passive: true });
+
+const refreshResults = () => {
+  revealToolbar();
+  render();
+  const offset = document.querySelector('main').getBoundingClientRect().top - toolbar.offsetHeight - 12;
+  if (offset < 0) window.scrollBy(0, offset);
+};
+
+const selectedTitle = () => {
+  const title = new URLSearchParams(location.search).get('film');
+  return records.some(item => item.movie_title === title) ? title : null;
+};
+
+const selectFilm = (title) => {
+  history.replaceState({ ...history.state, listY: window.scrollY, query: search.value }, '');
+  history.pushState({ inlineFilm: true, fromGallery: inGallery() }, '', movieUrl(title));
+  state.film = title;
+  refreshResults();
+  allFilms.focus({ preventScroll: true });
+};
+
+browse.addEventListener('click', () => {
+  if (inGallery() && history.state?.fromSchedule) return history.back();
+  if (inGallery()) {
+    history.replaceState(null, '', location.pathname);
+  } else {
+    history.replaceState({ listY: window.scrollY }, '');
+    history.pushState({ fromSchedule: true }, '', '?vue=films');
+  }
+  search.value = '';
+  refreshResults();
+});
+search.addEventListener('input', renderGallery);
+search.addEventListener('keydown', event => {
+  if (event.key === 'Enter') resultsEl.querySelector('.poster-link')?.click();
+});
+resultsEl.addEventListener('click', event => {
+  const link = event.target.closest('.showtime__movie-link, .poster-link');
+  if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  selectFilm(link.textContent);
+});
+allFilms.addEventListener('click', () => {
+  if (history.state?.inlineFilm) {
+    history.back();
+  } else {
+    history.replaceState(null, '', location.pathname);
+    state.film = null;
+    refreshResults();
+  }
+});
+window.addEventListener('popstate', event => {
+  state.film = selectedTitle();
+  search.value = event.state?.query || '';
+  render();
+  if (!state.film) {
+    browse.focus({ preventScroll: true });
+    requestAnimationFrame(() => window.scrollTo(0, event.state?.listY || 0));
+  }
+});
 
 // ==================================================
 // App initialization / bootstrap
 // ==================================================
 
-vfFilterEl.addEventListener('change', (event) => {
-  handleFilterChange((filters) => {
-    filters.versionFilters.vf = event.target.checked;
-  });
-});
+try {
+  const saved = JSON.parse(localStorage.getItem(versionStorageKey));
+  for (const key of Object.keys(versionControls)) {
+    if (typeof saved?.[key] === 'boolean') state.versionFilters[key] = saved[key];
+  }
+} catch {
+  // Use defaults when storage is unavailable or invalid.
+}
 
-vostFilterEl.addEventListener('change', (event) => {
-  handleFilterChange((filters) => {
-    filters.versionFilters.vost = event.target.checked;
+for (const [key, control] of Object.entries(versionControls)) {
+  control.addEventListener('change', () => {
+    state.versionFilters[key] = control.checked;
+    saveVersions();
+    updateActiveFilterUI();
+    render();
   });
-});
-
-vofFilterEl.addEventListener('change', (event) => {
-  handleFilterChange((filters) => {
-    filters.versionFilters.vof = event.target.checked;
-  });
-});
-
-movieToggleAllEl?.addEventListener('click', () => {
-  const allSelected = allMovies.length > 0 && state.movieFilters.size === allMovies.length;
-  handleFilterChange((filters) => {
-    if (allSelected) {
-      filters.movieFilters = new Set();
-    } else {
-      filters.movieFilters = new Set(allMovies);
-    }
-  });
-  syncControlsFromFilters(state);
-});
+}
 
 showAllDatesEl.addEventListener('change', (event) => {
   state.showAllDates = event.target.checked;
-  buildMovieOptions();
-  updateVersionSummary(state);
-  updateCinemaSummary(state);
   updateActiveFilterUI();
   render();
-});
-
-versionDropdownButton?.addEventListener('click', (event) => {
-  event.stopPropagation();
-  toggleDropdown(versionDropdownButton, versionDropdownPanel);
-});
-
-cinemaDropdownButton?.addEventListener('click', (event) => {
-  event.stopPropagation();
-  toggleDropdown(cinemaDropdownButton, cinemaDropdownPanel);
-});
-
-versionDropdownPanel?.addEventListener('click', (event) => {
-  event.stopPropagation();
-});
-
-cinemaDropdownPanel?.addEventListener('click', (event) => {
-  event.stopPropagation();
-});
-
-document.addEventListener('click', () => {
-  closeDropdowns();
 });
 
 document.addEventListener('click', (event) => {
@@ -1398,12 +734,10 @@ filtersSheetEl?.addEventListener('touchend', () => {
   }
 });
 
-buildMovieOptions();
+state.film = selectedTitle();
+state.cinemaFilters = loadCinemas();
 buildCinemaOptions();
-updateVersionSummary();
-updateCinemaSummary();
-initTabs();
-updateCinemaFilterVisibility();
+syncControlsFromFilters(state);
 renderLastUpdated();
 updateActiveFilterUI();
 render();

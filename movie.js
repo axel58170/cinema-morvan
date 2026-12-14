@@ -49,7 +49,38 @@ const findMovie = (movies, title) => {
   return movies.find((m) => normalize(m.movie_title).includes(target) || target.includes(normalize(m.movie_title))) || null;
 };
 
+const showFilmImage = (movie) => {
+  const image = document.querySelector('#filmImage');
+  const urls = [...new Set([movie.backdrop_url, movie.poster_url_w780, movie.poster_url].filter(Boolean))];
+  const tryNext = () => {
+    const url = urls.shift();
+    if (!url) return;
+    image.classList.toggle('is-poster', url !== movie.backdrop_url);
+    image.alt = url === movie.backdrop_url ? '' : `Affiche de ${movie.movie_title}`;
+    image.src = url;
+  };
+  image.addEventListener('load', () => { image.hidden = false; });
+  image.addEventListener('error', tryNext);
+  tryNext();
+};
+
 const render = async () => {
+  const from = new URLSearchParams(location.search).get('from') || 'date';
+  const back = document.querySelector('#programmeLink');
+  if (from === 'film') back.href = 'index.html?mode=film';
+
+  // A shared film URL has no programme entry to restore.
+  const referrer = document.referrer && new URL(document.referrer);
+  const programme = new URL('index.html', location.href);
+  if (referrer && referrer.origin === programme.origin &&
+      [programme.pathname, new URL('.', programme).pathname].includes(referrer.pathname) &&
+      history.length > 1) {
+    back.addEventListener('click', (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      history.back();
+    });
+  }
   const titleParam = getQueryTitle();
   const movieTitleEl = document.querySelector('#movieTitle');
   const movieMetaEl = document.querySelector('#movieMeta');
@@ -84,6 +115,8 @@ const render = async () => {
   }
 
   movieTitleEl.textContent = movie.movie_title;
+  document.title = `${movie.movie_title} — Programme cinéma`;
+  showFilmImage(movie);
 
   const metaParts = [];
   if (movie.director) metaParts.push(decodeEntities(movie.director));
